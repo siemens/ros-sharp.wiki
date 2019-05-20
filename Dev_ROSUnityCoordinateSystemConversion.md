@@ -10,7 +10,6 @@
 | Up       | <span style="color:green">Y</span> | <span style="color:blue">Z</span>   |
 | Rotation | clockwise                          | counter-clockwise                   |
 
-*Unity coordinate system with solid lines, ROS coordinate system with dashed lines;*
 <img src="./img/Dev_ROSUnityCoordinateSystems.PNG" alt="drawing" width="400" />
 
 
