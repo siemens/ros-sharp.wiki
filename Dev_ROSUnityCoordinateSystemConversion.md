@@ -10,7 +10,7 @@
 | Up       | <span style="color:green">Y</span> | <span style="color:blue">Z</span>   |
 | Rotation | clockwise                          | counter-clockwise                   |
 
-<img width="400" src="img/Dev_ROS_Unity_Coordinate_Systems.PNG" />
+<img width="500" src="img/Dev_ROS_Unity_Coordinate_Systems.PNG" />
 
 ### Transform Extensions in ROS#
 `TransformExtensions.cs` script of ROS# handles coordinate system conversions by keeping the Forward-Leftward-Upward convention same for both simulation platforms.
