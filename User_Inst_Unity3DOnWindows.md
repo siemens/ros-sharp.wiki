@@ -14,17 +14,22 @@
 
 Now [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [UrdfImporter](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter) are included in your [Unity](https://unity3d.com/) project.
 Once the plugins have been loaded, the following new menu items will show up:
-* `ROSBridgeClient` > `Import URDF Assets...`<br />
-![ROSbridge in Unity](img/User_Inst_Unity3DOnWindows_RosBridgeClient.png)<br />
-* `GameObject` > `3D Object` > `URDF Model...`<br />
-![URDF# in Unity](img/User_Inst_Unity3DOnWindows_AddURDFModel.png)<br />
-Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in [these tutorials](User_App_ROS_ApplicationExamplesWithROSConnection).<br />
-![Assets folder in Unity](img/User_Inst_Unity3DOnWindows_Assets.PNG)<br />
+* `ROSBridgeClient` > `Generate Messages` \ `Transfer URDF to ROS` \ `Transfer URDF from ROS` 
+
+![ROSbridge in Unity](img/User_Inst_Unity3DOnWindows_RosBridgeClient.png)
+
+* `GameObject` > `3D Object` > `URDF Model (import)` \ `URDF Model (new)`
+
+![URDF# in Unity](img/User_Inst_Unity3DOnWindows_AddURDFModel.png)
+
+Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in [these tutorials](User_App_ROS_ApplicationExamplesWithROSConnection).
+
+![Assets folder in Unity](img/User_Inst_Unity3DOnWindows_Assets.PNG)
 
 
 ##### Next tutorial: [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
 
 ----
-© Siemens AG, 2017-2018
+© Siemens AG, 2017-2019
 Author: Verena Röhrl
 (verena.roehrl@siemens.com)

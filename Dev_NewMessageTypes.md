@@ -104,5 +104,5 @@ namespace RosSharp.RosBridgeClient
 }
 ```
 ----
-© Siemens AG, 2017-2018
+© Siemens AG, 2017-2019
 Author: Suzannah Smith (suzannah.smith@siemens.com)

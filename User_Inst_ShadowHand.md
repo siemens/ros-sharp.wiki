@@ -2,7 +2,7 @@
 
 This tutorial explains how to acquire the [Shadow Hand](https://www.shadowrobot.com/products/dexterous-hand/) [URDF](http://wiki.ros.org/urdf) model.
 
-In Windows, get the sources via:
+In Windows Command Prompt, Windows PowerShell or UNIX Terminal, get the sources via:
 ```
 $ git clone https://github.com/shadow-robot/simox_ros
 ```
@@ -15,6 +15,6 @@ That's it! The [Shadow Hand](https://www.shadowrobot.com/products/dexterous-hand
 ##### Next tutorial: [1.7 Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample)
 
 ----
-© Siemens AG, 2017-2018
+© Siemens AG, 2017-2019
 Author: Verena Röhrl
 (verena.roehrl@siemens.com)

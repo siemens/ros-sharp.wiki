@@ -26,5 +26,5 @@ $ gazebo --version
 ##### Next tutorial: [1.5 TurtleBot2](User_Inst_TurtleBot2)
 
 ----
-© Siemens AG, 2018
+© Siemens AG, 2018-2019
 Author: Berkay Alp Cakal (berkay_alp.cakal.ct@siemens.com)

@@ -16,7 +16,7 @@ $ roslaunch file_server ros_sharp_communication.launch
 * Change the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`
 * Select a URDF file to export. In order to transfer meshes and texture files properly, the URDF file must be in the same root folder as the assets.
 * Enter a ROS package name. The URDF file and any resources it needs will be transfered to this package. If the package doesn't already exist in your catkin workspace, a new one with this name will be created.
-* Initiate the transfer by clicking the button `Read Robot Description`.
+* Initiate the transfer by clicking the button `Publish Robot Description`.
 
 ### In Ubuntu VM:
 * In your catkin workspace, all URDF files will be in the package that you specified previously. As well, you can now access the rosparams `/robot_description` and `/robot_name`.
@@ -29,6 +29,6 @@ $ roslaunch file_server visualize_robot.launch
 ##### Next tutorial: [2.3 Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)
 
 ----
-© Siemens AG, 2018
+Â© Siemens AG, 2018-2019
 Author: Suzannah Smith
 (suzannah.smith@siemens.com)

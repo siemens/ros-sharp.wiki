@@ -1,5 +1,5 @@
 # 1.2 Ubuntu on [Oracle VM VirtualBox](https://www.virtualbox.org/)
-* Follow [this tutorial](https://linus.nci.nih.gov/bdge/installUbuntu.html) to download Oracle VM VirtualBox and create a new VM.
+* Follow [this tutorial](https://brb.nci.nih.gov/seqtools/installUbuntu.html) to download Oracle VM VirtualBox and create a new VM.
 
 ## Setting up the Network
 In Oracle VirtualBox, make sure the Ubuntu VM is powered off. Then open the settings for the Ubuntu VM. In the Network tab, add two new network adapters:
@@ -17,6 +17,6 @@ These settings are needed so that the [RosBridgeClient](https://github.com/sieme
 ##### Next tutorial: [1.3 ROS on Ubuntu](User_Inst_ROSOnUbuntu)
 
 ----
-© Siemens AG, 2017-2018
+© Siemens AG, 2017-2019
 Author: Verena Röhrl
 (verena.roehrl@siemens.com)
