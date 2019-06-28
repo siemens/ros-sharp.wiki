@@ -15,15 +15,16 @@ $ roslaunch file_server ros_sharp_communication.launch
 * In the dialog box, change the address to the IP address of `enp0s8` mentioned earlier in [tutorial 1.2](User_Inst_UbuntuOnOracleVM)
 * Change the port to `9090` as displayed in the `roslaunch` terminal. `ws://xxx.xxx.xxx.xxx:9090`
 * Select a URDF file to export. In order to transfer meshes and texture files properly, the URDF file must be in the same root folder as the assets.
-* Enter a ROS package name. The URDF file and any resources it needs will be transfered to this package. If the package doesn't already exist in your catkin workspace, a new one with this name will be created.
+* Enter a ROS package name. The URDF file and any resources it needs will be transferred to this package. If the package doesn't already exist in your catkin workspace, a new one with this name will be created.
 * Initiate the transfer by clicking the button `Publish Robot Description`.
 
 ### In Ubuntu VM:
 * In your catkin workspace, all URDF files will be in the package that you specified previously. As well, you can now access the rosparams `/robot_description` and `/robot_name`.
-* To visualize the transfered robot, run the following command. This will launch `robot_state_publisher`, `joint_state_publisher`, and RVIZ.
+* To visualize the transferred robot, run the following command, replacing `<package name>` by the name of the ROS package that you specified in Unity above:
  ```
-$ roslaunch file_server visualize_robot.launch
+$ roslaunch file_server visualize_robot.launch model:=$(find <package name>)/robot_description.urdf
 ```
+ This will launch `robot_state_publisher`, `joint_state_publisher`, and RVIZ.
 ![RVIZ](img/User_App_ROS_TransferURDFToROS_RVIZ.PNG)<br />
 
 ##### Next tutorial: [2.3 Gazebo Simulation Example](User_App_ROS_GazeboSimulationExample)
