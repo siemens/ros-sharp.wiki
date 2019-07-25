@@ -16,7 +16,7 @@ Of course you wouldn't want to write a hundred message classes by class so we im
 
 - ROS actions consists of a goal, a result and a feedback. In accordance to the rules of ROS, we split them into 7 classes. For example, `actionlib_tutorials/Fibonacci` will be split into `FibonacciAction`, `FibonacciActionGoal`, `FibonacciActionResult`, `FibonacciFeedback`, `FibonacciGoal`, `FibonacciResult` and `FibonacciFeedback`. *Phew...How many Fibonacci's do you want?*
 
-    - Generated ROS actions classes inherit corresponding base classes under [`Libraries/RosBridgeClient/BaseMessages/Actions`](https://github.com/sye8/ros-sharp/tree/action/Libraries/RosBridgeClient/BaseMessages)
+    - Generated ROS actions classes inherit corresponding base classes under [`Libraries/RosBridgeClient/BaseMessages/Actions`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/BaseMessages)
 
 - Messages, services and actions will get their own folder after generation, under the folder named after their package name. For example, `Nav/msg` and `Nav/srv`
 
@@ -28,15 +28,15 @@ The magic resides in the `RosBridgeClient > Auto Generate Messages/Services/Acti
 
 There are a few flavors to it. You can choose to generate a single message, messages of a package or all messages under a directory.
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_SubMenu.PNG)
+![](img/Dev_MsgGen_Unity_SubMenu.PNG)
 
 ### 1. Single message
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_Single1.PNG)
+![](img/Dev_MsgGen_Unity_Single1.PNG)
 
-In the editor window, find your target by `Browse File...` and once the message file is selected, we will extract the package name for you assuming ROS folder structure (you can change the package name of course). 
+In the editor window, find your target by `Browse File...` and once the message file is selected, we will extract the package name for you assuming ROS folder structure (you can change the package name of course).
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_Single2.PNG)
+![](img/Dev_MsgGen_Unity_Single2.PNG)
 
 The default output folder is `Assests/RosSharpMessages` but again, you can change that by `Select Folder...`
 
@@ -44,17 +44,17 @@ When you are ready, just hit `GENERATE!` and C# script for the message will be r
 
 ### 2. Package message
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_Package1.PNG)
+![](img/Dev_MsgGen_Unity_Package1.PNG)
 
 The editor window looks strikingly familiar right? The only difference is that this time, you will be selecting the folder of your ROS package, and we will chase down and find the message files.
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_Package2.PNG)
+![](img/Dev_MsgGen_Unity_Package2.PNG)
 
 When you are ready, hit `GENERATE!`
 
 ### 3. Directory message
 
-![](https://code.siemens.com/mechatronic/virtual-mechatronics/ros-sharp/ros-sharp-wiki/raw/master/img/Dev_MsgGen_Unity_Directory.PNG)
+![](img/Dev_MsgGen_Unity_Directory.PNG)
 
 This time, we will take over package naming since there is probably more than one package under the directory.
 
@@ -86,7 +86,7 @@ In a world without Unity, you still get to use the magic in the form of a consol
     * `-o` or `--output`            Specify output path
 * For example:
     * Generate a single message at the current directory:                       `./RosMsgGen.exe <input file>`
-    * Generate a package service at a choosen directory:                        `./RosMsgGen.exe -p -s <input directory> -o <output directory>`
+    * Generate a package service at a chosen directory:                        `./RosMsgGen.exe -p -s <input directory> -o <output directory>`
     * Generate actions under a directory with verbose at the current directory: `/RosMsgGen.exe -v -r -a <input directory>`
 
 ## Option 3: Handcraft Messages in the RosbridgeClient Library
