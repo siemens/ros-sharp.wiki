@@ -23,7 +23,7 @@ And we shall call it with a very unoriginal name `FibonacciClient`.
 
 Please take a look at the code at `Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionClientComponent.cs`
 
-Original can be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionClientComponent.cs) 
+Original can be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionClientComponent.cs)
 
 #### 1.2.2 The code explained
 
@@ -110,7 +110,7 @@ Before the first frame update when we enter play mode ([Start](https://docs.unit
             result = client.GetResultString();
         }
 ```
-For each frame ([Update](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html)]), we will update our displayed action status from client instance. 
+For each frame ([Update](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html)]), we will update our displayed action status from client instance.
 
 ```csharp
         private void OnDestroy()
@@ -224,7 +224,7 @@ These methods expose `protected` methods to `FibonacciActionClientComponent` to 
 
 Please take a look at the code at `Assets/RosSharp/Scripts/RosBridgeClient/Editor/FibonacciAction/FibonacciActionClientEditor.cs`
 
-Original and be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/Editor/FibonacciAction/FibonacciActionClientEditor.cs) 
+Original and be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/Editor/FibonacciAction/FibonacciActionClientEditor.cs)
 
 #### 1.3.2 The code explained
 
@@ -279,7 +279,7 @@ The above adds the `SendGoal` and `CancelGoal` button that calls corresponding m
 
 ## 2. Attach client script to `FibonacciClient` GameObject
 
-Now since we have all the parts ready, attach `FibonacciActionClientComponent` to `FibonacciClient` GameObject by dragging the script from project browser and dropping on `FibonacciClient`. 
+Now since we have all the parts ready, attach `FibonacciActionClientComponent` to `FibonacciClient` GameObject by dragging the script from project browser and dropping on `FibonacciClient`.
 
 Select `FibonacciClient` and check the inspector to see that `FibonacciActionClientComponent` has been attached
 
@@ -308,4 +308,6 @@ Then, back in Unity, start play mode and click `Send Goal` in `FibonacciClient` 
 
 ![User_App_UnityClient_Inspector_Feedback](img/User_App_UnityClient_Inspector_Feedback.PNG)
 
-© Siemens AG, 2017-2019 Author: Sifan Ye (sifan.ye@siemens.com)
+----
+© Siemens AG, 2019
+Author: Sifan Ye (sifan.ye@siemens.com)

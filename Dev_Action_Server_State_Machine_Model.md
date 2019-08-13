@@ -23,7 +23,7 @@ Our [`ActionServer`](https://github.com/siemens/ros-sharp/blob/master/Libraries/
 | **setRejected**    | `protected void SetRejected()`         | `protected virtual void OnGoalRejected()`               |
 | **setSucceeded**   | `protected void SetSucceeded()`        | `protected virtual void OnGoalSucceeded()`              |
 | **setAborted**     | `protected void SetAborted()`          | `protected virtual void OnGoalAborted()`                |
-| **setCanceled**    | `protected void SetCanceled()`         | `protected virtual void OnGoalCanceled()`               | 
+| **setCanceled**    | `protected void SetCanceled()`         | `protected virtual void OnGoalCanceled()`               |
 
 ### 1.0 Action Status
 
@@ -103,7 +103,7 @@ Updates current action status and calls `PublishStatus()`. Optionally, user can 
 
 **`protected void PublishStatus()`**
 
-Publishes current action status as the first element of a [`GoalStatusArray`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/MessageTypes/Actionlib/msg/GoalStatusArray.cs) to `<action name>/status` topic. If current status is `NO_GOAL`, an empty array is published. 
+Publishes current action status as the first element of a [`GoalStatusArray`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/MessageTypes/Actionlib/msg/GoalStatusArray.cs) to `<action name>/status` topic. If current status is `NO_GOAL`, an empty array is published.
 
 **`protected void PublishFeedback()`**
 
@@ -129,4 +129,6 @@ To start advertising and subscribing, please call `Start()`. Note that `Start()`
 
 `Stop()` will unadvertise and unsubscribe all topics and close the socket it is using.
 
-© Siemens AG, 2017-2019 Author: Sifan Ye (sifan.ye@siemens.com)
+----
+© Siemens AG, 2019
+Author: Sifan Ye (sifan.ye@siemens.com)

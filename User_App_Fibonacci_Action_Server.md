@@ -39,13 +39,13 @@ For this example, we will only implement the following simplified state machine:
 | **setAccepted**    | `protected void SetAccepted()`         | `protected abstract void OnGoalActive()`                |
 | **setRejected**    | `protected void SetRejected()`         | `protected virtual void OnGoalRejected()`               |
 | **setSucceeded**   | `protected void SetSucceeded()`        | `protected virtual void OnGoalSucceeded()`              |
-| **setCanceled**    | `protected void SetCanceled()`         | `protected virtual void OnGoalCanceled()`               | 
+| **setCanceled**    | `protected void SetCanceled()`         | `protected virtual void OnGoalCanceled()`               |
 
 #### 1.2.1 The code
 
 Please take a look at the code at `Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionServerComponent.cs`
 
-Original can be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionServerComponent.cs) 
+Original can be found [in our repository](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/ActionHandling/FibonacciActionServerComponent.cs)
 
 #### 1.2.2 The code explained
 
@@ -142,7 +142,7 @@ For each frame ([Update](https://docs.unity3d.com/ScriptReference/MonoBehaviour.
             server.Stop();
         }
     }
-``` 
+```
 When Unity exits play mode ([OnDestroy](https://docs.unity3d.com/2017.1/Documentation/ScriptReference/MonoBehaviour.OnDestroy.html)) we will stop the server
 
 ```csharp
@@ -256,7 +256,7 @@ When we receive a goal, we will determine if the goal is valid, then accept or r
             // Left blank for this example
         }
 ```
-Since we will be on `PENDING` for a very brief amount of time (namely the `OnGoalReceived()` code block), we will not do anything `OnGoalRecalling`. 
+Since we will be on `PENDING` for a very brief amount of time (namely the `OnGoalReceived()` code block), we will not do anything `OnGoalRecalling`.
 
 ```csharp
         protected override void OnGoalRejected()
@@ -331,7 +331,7 @@ After the goal is canceled, we will publish our intermediate result.
 `ActionServer` base classes uses `abstract` log methods and we implement those here with Unity `Debug` class to be visible in Unity console and log.
 
 ## 2. Attach server script to `FibonacciServer` GameObject
-Now since we have all the parts ready, attach `FibonacciActionServerComponent` to `FibonacciServer` GameObject by dragging the script from project browser and dropping on `FibonacciServer`. 
+Now since we have all the parts ready, attach `FibonacciActionServerComponent` to `FibonacciServer` GameObject by dragging the script from project browser and dropping on `FibonacciServer`.
 
 Select `FibonacciServer` and check the inspector to see that `FibonacciActionServerComponent` has been attached
 
@@ -339,7 +339,7 @@ Select `FibonacciServer` and check the inspector to see that `FibonacciActionSer
 
 ### 3.1 Fire up ROS Bridge
 
-*Note: This section assumes that you have ROS installed on a machine accessible from Unity machine.
+*Note: This section assumes that you have ROS installed on a machine accessible from Unity machine.*
 
 In order to get Unity to talk to ROS, fire up `RosBridgeClient` by running the following in terminal:
 
@@ -363,4 +363,6 @@ Once the goal has succeeded, check back in your ROS machine and see that the cli
 
 ![User_App_Actionlib_RosClientSuccess](img/User_App_Actionlib_RosClientSuccess.PNG)
 
-© Siemens AG, 2017-2019 Author: Sifan Ye (sifan.ye@siemens.com)
+----
+© Siemens AG, 2019
+Author: Sifan Ye (sifan.ye@siemens.com)

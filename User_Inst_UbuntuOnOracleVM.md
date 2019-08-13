@@ -1,4 +1,7 @@
 # 1.2 Ubuntu on [Oracle VM VirtualBox](https://www.virtualbox.org/)
+
+__For Windows 10 users, Ubuntu VM can also be set up in Hyper-V. Please find a guide [here](User_Inst_UbuntuOnHyperV).__
+
 * Follow [this tutorial](https://brb.nci.nih.gov/seqtools/installUbuntu.html) to download Oracle VM VirtualBox and create a new VM.
 
 ## Setting up the Network
