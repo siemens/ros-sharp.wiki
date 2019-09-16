@@ -22,7 +22,7 @@ $ roslaunch file_server ros_sharp_communication.launch
 * In your catkin workspace, all URDF files will be in the package that you specified previously. As well, you can now access the rosparams `/robot_description` and `/robot_name`.
 * To visualize the transferred robot, run the following command, replacing `<package name>` by the name of the ROS package that you specified in Unity above:
  ```
-$ roslaunch file_server visualize_robot.launch model:=$(find <package name>)/robot_description.urdf
+$ roslaunch file_server visualize_robot.launch model:=$(rospack find <package name>)/robot_description.urdf
 ```
  This will launch `robot_state_publisher`, `joint_state_publisher`, and RVIZ.
 ![RVIZ](img/User_App_ROS_TransferURDFToROS_RVIZ.PNG)<br />
