@@ -137,7 +137,7 @@ __Example Publisher Script:__
 ```
 namespace RosSharp.RosBridgeClient
 {
-    public class FloatPublisher : Publisher<MessageTypes.Std.Float32>
+    public class FloatPublisher : UnityPublisher<MessageTypes.Std.Float32>
     {
         public float messageData;
 
@@ -169,7 +169,7 @@ __Example Subscriber Script:__
 ```
 namespace RosSharp.RosBridgeClient
 {
-    public class FloatSubscriber : Subscriber<MessageTypes.Std.Float32>
+    public class FloatSubscriber : UnitySubscriber<MessageTypes.Std.Float32>
     {
         public float messageData;
 
