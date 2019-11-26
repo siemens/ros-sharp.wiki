@@ -52,7 +52,7 @@ $ rosrun actionlib_tutorials fibonacci_client
 
 *Image from [ROS Actionlib Detailed Description](http://wiki.ros.org/actionlib/DetailedDescription)*
 
-* [`ActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/ActionServer.cs) implements the state machine model above. (See [Action Server State Machine Model](Action-Server-State-Machine-Model) for details). For this example, we will only implement the following simplified state machine:
+* [`ActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/ActionServer.cs) implements the state machine model above. (See [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model) for details). For this example, we will only implement the following simplified state machine:
 
 ![User_App_UnityServer_StateMachine](img/User_App_UnityServer_StateMachine.PNG)
 
