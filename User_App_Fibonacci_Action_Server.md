@@ -7,8 +7,9 @@
 4. The Code Explained
 
 ## 0. Requirements
+This tutorial assumes that you have completed:
 
-- [1 - Installation and Configuration](User_Inst_InstallationAndConfiguration).
+- [1. Installation and Configuration](User_Inst_InstallationAndConfiguration)
 - [Writing a Simple Action Client](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient)
 - [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
 
@@ -32,7 +33,7 @@
 ```sh
 $ roslaunch rosbridge_server rosbridge_websocket.launch
 ```
-* Then get Fibonacci client from ROS tutorial [Writing a Simple Action Client](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient) running by executing the following in a separate terminal window:
+* Then get Fibonacci client from ROS tutorial ["Writing a Simple Action Client"](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient) running by executing the following in a separate terminal window:
 
 ```sh
 $ rosrun actionlib_tutorials fibonacci_client

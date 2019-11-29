@@ -8,7 +8,7 @@
 ## 0. Requirements
 This tutorial assumes that you have completed:
 
-- [Installation and Configuration of ROS#](User_Inst_InstallationAndConfiguration).
+- [1. Installation and Configuration of ROS#](User_Inst_InstallationAndConfiguration)
 - [Writing a Simple Action Server using the Execute Callback](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29)
 - [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
 
@@ -20,7 +20,7 @@ This tutorial assumes that you have completed:
 ```sh
 $ roslaunch rosbridge_server rosbridge_websocket.launch
 ```
-* Then get Fibonacci action server from ROS tutorial [Writing a Simple Action Server using the Execute Callback](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29) running by executing the following in a separate terminal window:
+* Then get Fibonacci action server from ROS tutorial ["Writing a Simple Action Server using the Execute Callback"](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29) running by executing the following in a separate terminal window:
 
 ```sh
 $ rosrun actionlib_tutorials fibonacci_server
