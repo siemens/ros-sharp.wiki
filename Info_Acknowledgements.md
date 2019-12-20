@@ -2,15 +2,17 @@
 
 * [Martin Bischoff](https://github.com/MartinBischoff)
 * [Berkay Alp Cakal](https://github.com/berkayalpcakal)
-* [Daniel Reiter](https://github.com/ReitDan)
 * [Verena Roehrl](https://github.com/roehrlverena)
-* [Sifan Ye](https://github.com/sye8)
 
 ### Former Members and Visitors ###
+* [Daniel Reiter](https://github.com/ReitDan)
 * [Suzannah Smith](https://github.com/SuzannahSmith)
 * [Rahul Warrier](https://github.com/jaguar243)
+* [Sifan Ye](https://github.com/sye8)
 
 ## Special Thanks ##
+* [flonou](https://github.com/flonou) for code improvements in various ROS# scripts
+* [Ca Ja](https://github.com/MrNic3guy) for making Subscribe method thread-safe
 * [akira_you](https://github.com/akirayou) for adding the time stamp switching and BSON (de-)serialization features.
 * [David Whitney](https://github.com/dwhit) and [tarukosu](https://github.com/tarukosu-) for UWP platform support.
 * [Jeremy Fix](https://github.com/jeremyfix) for providing some helpful ROS communication example scripts in Unity.
