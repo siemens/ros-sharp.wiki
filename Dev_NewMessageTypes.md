@@ -1,32 +1,26 @@
 # How to add new Message Types
 
-From time to time, one will realize that the MessageTypes which come with the ROS# repository are not enough for their project. We can't simply include all possible MessageTypes.
 
-Of course you wouldn't want to write a hundred message classes by class so we implemented some magic to ask a computer to do the heavy lifting
+This wiki page aims to explain how to add new message types in ROS#.
 
-## Before we start, here is something you need to know...
+### Some general remarks
 
-- The parent of all ROS# messages and services, no matter their origins, is the `RosSharp.RosBridgeClient.Message` class
+- All ROS# messages and services are defined under the namespace the `RosSharp.RosBridgeClient.Message`, and they implement the abstract class `Message.cs`.
 
-- They will all bear a constant string called the `RosMessageName`, their names in an alternative dimension called ROS. One commonly known name `"std_msgs/Float32"` serves to be an example
+- All ROS# messages have a constant string called `RosMessageName` as the class property, which indicates their names in ROS (e.g. `"sensor_msgs/JointState"`, `"std_msgs/Float32"`). Other message fields should be C# class properties (required by the .NET JSON serialization API). Make sure that field names are consistent on both ROS and ROS# side, especially the lowercase/uppercases letters.
 
-- C# classes of ROS messages will fall under the namespace `RosSharpClient.MessageTypes`
+- ROS services consist of a **Request** and a **Response**. In ROS#, they are separated into two different classes. For example, `std_srvs/SetBool` will be split into `SetBoolRequest` and `SetBoolResponse`.
 
-- ROS services consists of a Request and a Response. In ROS#, we managed to seperate the two classes and throw them into their own respective C# scripts. For example, `std_srvs/SetBool` will be split into `SetBoolRequest` and `SetBoolResponse`.
+- ROS actions consist of a **goal**, a **result** and a **feedback**. Following the ROS conventions of generating action messages, in ROS# action messages are split into 7 classes. For example, messages of `actionlib_tutorials/Fibonacci` will be split into `FibonacciAction`, `FibonacciGoal`, `FibonacciActionGoal`, `FibonacciResult`, `FibonacciActionResult`, `FibonacciFeedback` and `FibonacciActionFeedback` message classes.
 
-- ROS actions consists of a goal, a result and a feedback. In accordance to the rules of ROS, we split them into 7 classes. For example, `actionlib_tutorials/Fibonacci` will be split into `FibonacciAction`, `FibonacciActionGoal`, `FibonacciActionResult`, `FibonacciFeedback`, `FibonacciGoal`, `FibonacciResult` and `FibonacciFeedback`. *Phew...How many Fibonacci's do you want?*
+- Generated action message classes inherit corresponding base classes under [`Libraries/RosBridgeClient/BaseMessages/Actions`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/BaseMessages).
 
-    - Generated ROS actions classes inherit corresponding base classes under [`Libraries/RosBridgeClient/BaseMessages/Actions`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/BaseMessages)
+- Messages, services and actions will get their own folder after generation, under the folder named after their package name. For example, `Nav/msg` and `Nav/srv`.
 
-- Messages, services and actions will get their own folder after generation, under the folder named after their package name. For example, `Nav/msg` and `Nav/srv`
+- Naming message fields with words which are actually the C# keywords should be avoided.
 
-- What? You slipped in some C# reserved words as field names? Don't worry, we will append an `_` in front so C# compiler doesn't complain. You will get a stern warning from us though.
-
-## Option 1: Generate Message Types in Unity from local ROS message files
-
-The magic resides in the `RosBridgeClient > Auto Generate Messages/Services/Actions` menu, depending on the input file type.
-
-There are a few flavors to it. You can choose to generate a single message, messages of a package or all messages under a directory.
+## Option 1: Generate Message Types in Unity3D using local ROS message files
+Select the appropriate submenu under the `RosBridgeClient > Auto Generate Messages/Services/Actions` menu, depending on the input file type. You can choose to generate a single message, messages of a package or all messages under a directory.
 
 ![](img/Dev_MsgGen_Unity_SubMenu.PNG)
 
@@ -34,11 +28,11 @@ There are a few flavors to it. You can choose to generate a single message, mess
 
 ![](img/Dev_MsgGen_Unity_Single1.PNG)
 
-In the editor window, find your target by `Browse File...` and once the message file is selected, we will extract the package name for you assuming ROS folder structure (you can change the package name of course).
+In the editor window, find your target by `Browse File...` and once the message file is selected, the package name will be extracted assuming the ROS folder structure, but you can set the package name manually as well.
 
 ![](img/Dev_MsgGen_Unity_Single2.PNG)
 
-The default output folder is `Assests/RosSharpMessages` but again, you can change that by `Select Folder...`
+The default output folder is `Assests/RosSharpMessages`, but you can change it by `Select Folder...`
 
 When you are ready, just hit `GENERATE!` and C# script for the message will be ready for you, under `RosSharpMessages/PackageName`
 
@@ -46,7 +40,7 @@ When you are ready, just hit `GENERATE!` and C# script for the message will be r
 
 ![](img/Dev_MsgGen_Unity_Package1.PNG)
 
-The editor window looks strikingly familiar right? The only difference is that this time, you will be selecting the folder of your ROS package, and we will chase down and find the message files.
+A similar procedure is applied here. The only difference is that this time, you will be selecting the folder of your ROS package, and the message files will be found.
 
 ![](img/Dev_MsgGen_Unity_Package2.PNG)
 
@@ -56,13 +50,13 @@ When you are ready, hit `GENERATE!`
 
 ![](img/Dev_MsgGen_Unity_Directory.PNG)
 
-This time, we will take over package naming since there is probably more than one package under the directory.
+The tool will take over package naming since there are probably more than one package under the directory.
 
-Just select the folder that contains all the messages you want to generate, click `GENERATE!` and relax. A progress bar will let you know the progress
+Just select the folder that contains all the messages you want to generate, click `GENERATE!`.
 
-## Option 2: Use the console tool with local ROS message files
+## Option 2: Use a console tool with local ROS message files
 
-In a world without Unity, you still get to use the magic in the form of a console tool.
+It is possible to generate custom messages without Unity3D. You can use your favorite console tool to auto generate custom messages.
 
 ### 1. Build [RosSharp.sln](https://github.com/siemens/ros-sharp/blob/master/Libraries) in Visual Studio
 
@@ -72,10 +66,10 @@ In a world without Unity, you still get to use the magic in the form of a consol
     * Active Solution Platform: __Any CPU__
 * Click _Build_ > __Build Solution__
 
-### 2. *Use the tool, Luke!*
+### 2. Open a terminal
 
-* In your favourite console, navigate to `..Libraries/MessageGenerationConsoleTool/bin/Release`
-* Enter `./RosMsgGen.exe` to see instructions (which is what you will see below)
+* On your terminal, navigate to `..Libraries/MessageGenerationConsoleTool/bin/Release`
+* Enter `./RosMsgGen.exe` to see instructions;
 * Add the following flags to enable different functions
     * `-v` or `--verbose`           Outputs extra information
     * `-s` or `--service`           Generate service messages
@@ -89,24 +83,19 @@ In a world without Unity, you still get to use the magic in the form of a consol
     * Generate a package service at a chosen directory:                        `./RosMsgGen.exe -p -s <input directory> -o <output directory>`
     * Generate actions under a directory with verbose at the current directory: `/RosMsgGen.exe -v -r -a <input directory>`
 
-## Option 3: Handcraft Messages in the RosbridgeClient Library
-
-If you would like to revisit the old craft of creating a C# message class, consult the instructions below:
+## Option 3: Manually generate messages via RosbridgeClient library
 
 ### 1. Declare a new message type
 
-Add a new class in [`Libraries\RosBridgeClient\MessageTypes`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/Messagetypes) or any of its subfolders, and make it extend the [Message](https://github.com/siemens/ros-sharp/blob/master/RosBridgeClient/Message.cs) class.
+Add a new class in [`Libraries\RosBridgeClient\MessageTypes`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/MessageTypes) or any of its subfolders, and make it extend the [Message](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/BaseMessages/Message.cs) class. Here is an example code for "std_msgs/Float32";
 
 ```
-using Newtonsoft.Json;
-
 namespace RosSharp.RosBridgeClient.MessageTypes.Std
 {
     public class Float32 : Message
     {
-        [JsonIgnore]
         public const string RosMessageName = "std_msgs/Float32";
-        public float data;
+        public float data {get; set;}
 
         public Float32()
         {
@@ -131,7 +120,7 @@ Copy `RosBridgeClient.dll`
 
 ### 4. Use the new MessageType in your Unity Project
 
-Create a new script in [`Assets\RosSharp\Scripts\RosCommunication`](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Scripts/RosCommunication).
+You can create a publisher or a subscriber script under the folder [`Assets\RosSharp\Scripts\RosCommunication`](https://github.com/siemens/ros-sharp/tree/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/RosCommuncation);
 
 __Example Publisher Script:__
 ```
@@ -186,5 +175,5 @@ namespace RosSharp.RosBridgeClient
 }
 ```
 ----
-© Siemens AG, 2017-2019
+© Siemens AG, 2017-2020
 Author: Sifan Ye (sifan.ye@siemens.com)
