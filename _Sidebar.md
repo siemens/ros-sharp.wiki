@@ -28,6 +28,7 @@
 [ROS-Unity Coordinate System Conversions](Dev_ROSUnityCoordinateSystemConversion)<br />
 [How to add new Message Types](Dev_NewMessageTypes)<br />
 [RosBridgeClient Protocols](Dev_Protocols)<br />
+[RosBridgeClient Serializers](Dev_Serializers)<br />
 [Message Handling Code Map](https://github.com/siemens/ros-sharp/wiki/Dev_MessageHandlingCodeMap.pdf)<br />
 [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model)<br />
 [License Headers](Dev_LicenseHeaders)<br />
