@@ -38,5 +38,5 @@
 * [Contributors and Acknowledgements](Info_Acknowledgements)
 
 ----
-© Siemens AG, 2017-2018
+© Siemens AG, 2017-2020
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)

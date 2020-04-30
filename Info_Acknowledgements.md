@@ -2,15 +2,19 @@
 
 * [Martin Bischoff](https://github.com/MartinBischoff)
 * [Berkay Alp Cakal](https://github.com/berkayalpcakal)
+* [Daniel Reiter](https://github.com/ReitDan)
 * [Verena Roehrl](https://github.com/roehrlverena)
 
 ### Former Members and Visitors ###
-* [Daniel Reiter](https://github.com/ReitDan)
+
 * [Suzannah Smith](https://github.com/SuzannahSmith)
 * [Rahul Warrier](https://github.com/jaguar243)
 * [Sifan Ye](https://github.com/sye8)
 
 ## Special Thanks ##
+* [Jesper Smith](https://github.com/jespersmith) bug fix regarding min-max angle limits
+* [Odysseas Doumas](https://github.com/odydoum) for a new threading  model, new math functionalities and refactoring
+* [Reinbert](https://github.com/Reinbert) for the timestamp casting fix
 * [flonou](https://github.com/flonou) for code improvements in various ROS# scripts
 * [Ca Ja](https://github.com/MrNic3guy) for making Subscribe method thread-safe
 * [akira_you](https://github.com/akirayou) for adding the time stamp switching and BSON (de-)serialization features.
@@ -23,5 +27,5 @@
 
 ---
 
-© Siemens AG, 2017-2019
+© Siemens AG, 2017-2020
 Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
