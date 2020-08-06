@@ -12,6 +12,7 @@
 * [Sifan Ye](https://github.com/sye8)
 
 ## Special Thanks ##
+* [Eric Vollenweider](https://github.com/EricVoll) for providing an updated UWP platform support
 * [Jesper Smith](https://github.com/jespersmith) bug fix regarding min-max angle limits
 * [Odysseas Doumas](https://github.com/odydoum) for a new threading  model, new math functionalities and refactoring
 * [Reinbert](https://github.com/Reinbert) for the timestamp casting fix
