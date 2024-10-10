@@ -1,11 +1,11 @@
 # RosBridgeClient Serializers
 
-[*The rosbridge protocol is a specification for sending JSON based commands to ROS.*](http://wiki.ros.org/rosbridge_suite)
+[*"The rosbridge protocol is a specification for sending JSON based commands to ROS."*](http://wiki.ros.org/rosbridge_suite)
 
 In ROS# there are some options that you can choose to make (de-)serialization between the message packages and JSON based byte chunks. [.NET](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-overview) and [Newtonsoft](https://www.newtonsoft.com/json) are available JSON (de-)serialization tools in RosBridgeClient.
 
 RosBridgeClient is designed to keep the serialization generic. New serializers can be added by implementing the [ISerializer](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Serializers/ISerializer.cs) interface:
-```
+```csharp
 internal interface ISerializer
 {
     byte[] Serialize<T>(T obj);
@@ -26,7 +26,7 @@ You can see [NewtonsoftJsonSerializer.cs](https://github.com/siemens/ros-sharp/b
 A ```RosSocket``` is instantiated by passing in the ISerializer implementation that you want to use.
 
 Example:
-```
+```csharp
 // ...
 RosSocket rosSocket = new RosSocket(IProtocol protocol, ISerializer serializer);
 ```
@@ -35,7 +35,7 @@ RosSocket rosSocket = new RosSocket(IProtocol protocol, ISerializer serializer);
 
 ### 1. [.NET JSON Serializer](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Serializers/MicrosoftSerializer.cs)
 
-* .NET Framework 4.7.2 and later versions, find more info on its [documentation](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-overview).
+* .NET Framework 4.6.2 / .NET Standard 2.0 / .NET Core 6.0 and later versions, find more info on its [documentation](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-overview).
 * See the .NET dependencies [here](https://www.nuget.org/packages/System.Text.Json)
 
 ### 2. [Newtonsoft JSON Serializer](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Serializers/NewtonsoftJsonSerializer.cs)
@@ -44,5 +44,4 @@ RosSocket rosSocket = new RosSocket(IProtocol protocol, ISerializer serializer);
 * For platform compatibilities, please see the [issues](https://github.com/siemens/ros-sharp/issues?q=is%3Aissue+newtonsoft).
 
 ----
-© Siemens AG, 2020
-Author: Berkay Alp Cakal (berkay_alp.cakal.ct@siemens.com)
+© Siemens AG, 2017-2024

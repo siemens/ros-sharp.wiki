@@ -1,7 +1,7 @@
 # 3.1 Create, modify and/or export a URDF robot
 **Note:** This tutorial assumes that you have completed tutorials:
-* [1.1 Unity on Windows](User_Inst_Unity3DOnWindows)
-* [3.1 Import a URDF on Windows](User_App_NoROS_ImportURDFOnWindows)
+* [Configuring Unity](User_Inst_Unity3DOnWindows)
+* [Import a URDF on Windows](User_App_NoROS_ImportURDFOnWindows)
 
 ## Create
 
@@ -9,7 +9,7 @@
 Watch this [tutorial video](https://youtu.be/07q2mGxD2j8) for an example of how to build a URDF robot from scratch.
 
 ### Modify an existing URDF model 
-1. Import a URDF model, as outlined in [tutorial 3.1](User_App_NoROS_ImportUrdfOnWindows)
+1. Import a URDF model, as outlined in [Import Urdf On Windows Without ROS](User_App_NoROS_ImportUrdfOnWindows).
 2. Make any desired changes (e.g.: change a joint axis, move a link into the correct position, etc.). For an idea of how to accomplish this, watch the tutorial video linked above.
 
 ## Export
@@ -30,6 +30,4 @@ A URDF model created in ROS# can be used like any other robot. Watch this [video
 ##### Next tutorial: [3.3 Animate a Robot Model in Unity](User_App_NoROS_AnimateRobotModelInUnity3D)
 
 ----
-© Siemens AG, 2018
-Author: Suzannah Smith
-(suzannah.smith@siemens.com)
+Â© Siemens AG, 2017-2024

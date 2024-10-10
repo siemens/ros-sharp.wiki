@@ -1,25 +1,52 @@
 # 1.3 [ROS](http://www.ros.org/) on Ubuntu
-**Note:** This tutorial assumes that you have completed tutorial:
-* [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
+**Note:** This tutorial assumes that you have completed [Ubuntu on VM](User_Inst_UbuntuOnOracleVM) tutorial.
 
 
-## Setting up ROS on Ubuntu VM
-* For Ubuntu 16, follow [this tutorial](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Kinetic
-* For Ubuntu 18, follow [this tutorial](http://wiki.ros.org/melodic/Installation/Ubuntu) to install [ROS](http://www.ros.org/) Melodic
-* For other platforms, check [ROS Distributions Page](http://wiki.ros.org/Distributions)
-* Follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to install and configure the  [ROS](http://www.ros.org/) environment
-* Install `rosbridge-suite` via
+### 1. Setting up ROS
+1. Check [ROS Distributions Page](http://wiki.ros.org/Distributions) for ROS/Ubuntu compatibility. 
+    * For Ubuntu 22, follow [this tutorial](https://docs.ros.org/en/humble/Installation.html) to install ROS2 Hubmle.     
+    * For Ubuntu 20, follow [this tutorial](http://wiki.ros.org/noetic/Installation/Ubuntu) to install ROS Noetic
+   
+2. Follow [this tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to  configure the ROS1 and [this tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html) for ROS2 environment. 
+
+
+### 2. Setting Up ROS Websocket
+
+ROS# uses websocket. So you need to install and launch a ROS 1 or ROS 2 websocket on your system. Here's how:
+
+* __For ROS1__
+
+```bash
+# Install rosbridge_suite
+sudo apt-get install ros-noetic-rosbridge-suite
+
+# Launch ROS 1 websocket
+roslaunch rosbridge_server rosbridge_websocket.launch
 ```
-$ sudo apt-get install ros-kinetic-rosbridge-server
+* __For ROS2__
+```bash
+# Install rosbridge_suite
+sudo apt-get install ros-humble-rosbridge-server
+
+# Launch ROS 2 websocket
+ros2 launch rosbridge_server rosbridge_websocket_launch.xml
 ```
-* Place the [file_server](https://github.com/siemens/ros-sharp/tree/master/ROS/file_server) package in the `src` folder of your Catkin workspace, then build by running `$ catkin_make` from the root folder of your catkin workspace. (Your catkin workspace is found in the home directory of the Ubuntu VM, and is usually called catkin_ws).
 
-See http://wiki.ros.org/rosbridge_suite for further information.
+### 3. Learning your Local IP
+
+You can find your local IP address using,
+  *  ```hostname -I``` (Ubuntu)
+  *  `ifconfifg` (Ubuntu, requries network tools)
+  *  ``ipconfig`` (Windows)
+
+>__Note:__ ROS#, Unity, and .NET projects: Ensure that ROS# and your ROS websocket server are running on the same local network.
 
 
-##### Next tutorial: [1.4 Gazebo Setup on VM](User_Inst_Gazebo)
+
+
+##### Next tutorial: [Gazebo Setup on VM](User_Inst_Gazebo)
 
 ----
-© Siemens AG, 2017-2019
-Author: Verena Röhrl
-(verena.roehrl@siemens.com)
+© Siemens AG, 2017-2024
+
+

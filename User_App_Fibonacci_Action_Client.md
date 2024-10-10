@@ -116,6 +116,9 @@ public void RegisterGoal()
 
 * For the use of action client implementation in a console application, please see [`FibonacciActionClientConsoleExample.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClientTest/FibonacciActionClientConsoleExample.cs).
 
+<br>
+
+**Next tutorial: [Fibonacci Action Server](User_App_Fibonacci_Action_Server)**
+
 ----
-© Siemens AG, 2019
-Author: Berkay Alp Cakal (berkay_alp.cakal.ct@siemens.com)
+© Siemens AG, 2017-2024

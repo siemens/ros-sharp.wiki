@@ -1,35 +1,18 @@
-# 1.1  Unity on Windows
-## Installing [Unity](https://unity3d.com/)
- * [Download](https://store.unity.com/) and install Unity
+# 1.1  Configuring Unity
 
-## Setting up Unity
-* Start Unity and follow on screen instructions to sign in/create an account
-* Create a new project
-* Copy the [RosSharp folder](https://github.com/siemens/ros-sharp/tree/master/Unity3D/Assets/RosSharp) from the latest commit of our [repository](https://github.com/siemens/ros-sharp) into the Assets folder of your Unity project.
+- Please see [platform support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support) and [external dependencies](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#external-dependencies) before. 
+- Change scripting backend to __Mono__ and api compatibility level to __.NET Framework__ (.NET 4.x Equivalent for older versions), since it is required by RosBridgeClient. To do this:
+    1. In the Unity menu, go to `Edit` > `Project Settings` > `Player`.
+    2. In the Inspector pane, look under `Other Settings` > `Configuration`.
+    3. Set `Scripting Backend` to `Mono`.
+    4. Set `Api Compatibility Level` to `.NET Framework`.
+   <img src="img/User_Inst_Unity3DOnWindows_UnityScriptConfig.png" alt="Unity Scripting Configuration" style="padding-top: 20px; padding-bottom: 20px; width: 80%; height: 80%;">
+    
+    > __Note:__ `IL2CPP` scripting backend support has only been tested to a limited extent on Windows. Support for other platforms is not guaranteed.
 
-**Note:** Make sure that Unity is using .NET Framework 4.x, since it is required by RosBridgeClient. To do this:
-* In the Unity menu, go to `Edit` > `Project Settings` > `Player`.
-* In the Inspector pane, look under `Other Settings` > `Configuration`.
-* Set `Scripting Runtime Version*` to `.Net 4.x Equivalent`.
+- __For Unity versions below 2022.3__, a very old version of the Newtonsoft.JSON package comes preinstalled, and it conflicts with ROS# because we already include a newer version of it. So you have to remove it but Unity may not allow. In this case, find it in the ``Packages`` folder (it's in the same directory with the `Assets` folder) in your file explorer and remove it manually.  
 
-Now [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/RosBridgeClient) and [UrdfImporter](https://github.com/siemens/ros-sharp/tree/master/UrdfImporter) are included in your [Unity](https://unity3d.com/) project.
-Once the plugins have been loaded, the following new menu items will show up:
-* `ROSBridgeClient` > `Generate Messages` \ `Transfer URDF to ROS` \ `Transfer URDF from ROS` 
-
-![ROSbridge in Unity](img/User_Inst_Unity3DOnWindows_RosBridgeClient.png)
-
-* `GameObject` > `3D Object` > `URDF Model (import)` \ `URDF Model (new)`
-
-![URDF# in Unity](img/User_Inst_Unity3DOnWindows_AddURDFModel.png)
-
-Furthermore various scripts and GameObjects are now contained in the `Assets` folder. These accomplish different functionalities explained in [these tutorials](User_App_ROS_ApplicationExamplesWithROSConnection).
-
-![Assets folder in Unity](img/User_Inst_Unity3DOnWindows_Assets.PNG)
-
-
-##### Next tutorial: [1.2 Ubuntu on Oracle VM](User_Inst_UbuntuOnOracleVM)
+##### Next tutorial: [1.2 Installing Ubuntu on Virtual Machine](User_Inst_UbuntuOnOracleVM)
 
 ----
-© Siemens AG, 2017-2019
-Author: Verena Röhrl
-(verena.roehrl@siemens.com)
+© Siemens AG, 2017-2024

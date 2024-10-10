@@ -36,5 +36,4 @@ In case you want to publish your contribution under a different License than the
 
 ---
 
-© Siemens AG, 2017-2018
-Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
+© Siemens AG, 2017-2024

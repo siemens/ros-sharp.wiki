@@ -19,6 +19,8 @@ This wiki page aims to explain how to add new message types in ROS#.
 
 - Naming message fields with words which are actually the C# keywords should be avoided.
 
+> Do not forget to select `ROS2 Message` if you are working with ROS2, as your version selection in the RosConnector component does not affect the message/action/service generation. 
+
 ## Option 1: Generate Message Types in Unity3D using local ROS message files
 Select the appropriate submenu under the `RosBridgeClient > Auto Generate Messages/Services/Actions` menu, depending on the input file type. You can choose to generate a single message, messages of a package or all messages under a directory.
 
@@ -26,25 +28,22 @@ Select the appropriate submenu under the `RosBridgeClient > Auto Generate Messag
 
 ### 1. Single message
 
-![](img/Dev_MsgGen_Unity_Single1.PNG)
 
 In the editor window, find your target by `Browse File...` and once the message file is selected, the package name will be extracted assuming the ROS folder structure, but you can set the package name manually as well.
 
-![](img/Dev_MsgGen_Unity_Single2.PNG)
+![](img/Dev_MsgGen_Unity_Single.PNG)
 
 The default output folder is `Assests/RosSharpMessages`, but you can change it by `Select Folder...`
 
-When you are ready, just hit `GENERATE!` and C# script for the message will be ready for you, under `RosSharpMessages/PackageName`
+When you are ready, just hit `Generate` and C# script for the message will be ready for you, under `RosSharpMessages/PackageName`
 
 ### 2. Package message
 
-![](img/Dev_MsgGen_Unity_Package1.PNG)
-
 A similar procedure is applied here. The only difference is that this time, you will be selecting the folder of your ROS package, and the message files will be found.
 
-![](img/Dev_MsgGen_Unity_Package2.PNG)
+![](img/Dev_MsgGen_Unity_Package.PNG)
 
-When you are ready, hit `GENERATE!`
+When you are ready, hit `Generate`
 
 ### 3. Directory message
 
@@ -52,7 +51,7 @@ When you are ready, hit `GENERATE!`
 
 The tool will take over package naming since there are probably more than one package under the directory.
 
-Just select the folder that contains all the messages you want to generate, click `GENERATE!`.
+Just select the folder that contains all the messages you want to generate, click `Generate`.
 
 ## Option 2: Use a console tool with local ROS message files
 
@@ -78,10 +77,11 @@ It is possible to generate custom messages without Unity3D. You can use your fav
     * `-p` or `--package`           Treat the directory as a single ROS package during message generation
     * `-n` or `--ros-package-name`  Specify the ROS package name for the message
     * `-o` or `--output`            Specify output path
+    * `--ros1`                      Generate for ROS1 instead of ROS2
 * For example:
     * Generate a single message at the current directory:                       `./RosMsgGen.exe <input file>`
     * Generate a package service at a chosen directory:                        `./RosMsgGen.exe -p -s <input directory> -o <output directory>`
-    * Generate actions under a directory with verbose at the current directory: `/RosMsgGen.exe -v -r -a <input directory>`
+    * Generate ROS1 Noetic actions under a directory with verbose at the current directory: `/RosMsgGen.exe -v -r -a --ros1 <input directory>`
 
 ## Option 3: Manually generate messages via RosbridgeClient library
 
@@ -90,6 +90,8 @@ It is possible to generate custom messages without Unity3D. You can use your fav
 Add a new class in [`Libraries\RosBridgeClient\MessageTypes`](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient/MessageTypes) or any of its subfolders, and make it extend the [Message](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/BaseMessages/Message.cs) class. Here is an example code for "std_msgs/Float32";
 
 ```
+#if !ROS2
+
 namespace RosSharp.RosBridgeClient.MessageTypes.Std
 {
     public class Float32 : Message
@@ -102,22 +104,24 @@ namespace RosSharp.RosBridgeClient.MessageTypes.Std
             data = 0;
         }
     }
+
 }
+
+#endif
 ```
 
 ### 2. Build [RosSharp.sln](https://github.com/siemens/ros-sharp/blob/master/Libraries) in Visual Studio
 
 * Open [`Libraries\RosSharp.sln`](https://github.com/siemens/ros-sharp/blob/master/Libraries) in Visual Studio
 * In _Build_ > _Configuration Manager_ select:
-    * Active Solution Configuration: __Release__
-    * Active Solution Platform: __Any CPU__
-* Click _Build_ > __Build Solution__
+    * Active Solution Configuration: ROS1 or ROS2
+    * Active Solution Platform: Any CPU
+* Click _Build_ > __Batch Build__. For more info see [preprocessor directives](Dev_PreProcDir.md).
 
-### 3. Update [RosBridgeClient.dll](https://github.com/siemens/ros-sharp/blob/master/Unity3D/Assets/RosSharp/Plugins/RosBridgeClient.dll) in your Unity Project
-Copy `RosBridgeClient.dll`
-* from `..Libraries\RosBridgeClient\bin\Release\`
-* to `...\Unity3D\Assets\RosSharp\Plugins\`
+### 3. Update the RosBridgeClient source in your Unity project
 
+* If you have configured the [post-build events](Dev_PostBuildEvents.md) correctly, this will be done automatically after a successful build.
+* Otherwise copy `Libraries\RosBridgeClient\MessageTypes` to `com.siemens.ros-sharp\Runtime\Libraries\RosBridgeClient\MessageTypes`. Remove all Visual Studio related files as Unity may not like them and throw an error.
 ### 4. Use the new MessageType in your Unity Project
 
 You can create a publisher or a subscriber script under the folder [`Assets\RosSharp\Scripts\RosCommunication`](https://github.com/siemens/ros-sharp/tree/master/Unity3D/Assets/RosSharp/Scripts/RosBridgeClient/RosCommuncation);
@@ -175,5 +179,4 @@ namespace RosSharp.RosBridgeClient
 }
 ```
 ----
-© Siemens AG, 2017-2020
-Author: Sifan Ye (sifan.ye@siemens.com)
+© Siemens AG, 2017-2024
