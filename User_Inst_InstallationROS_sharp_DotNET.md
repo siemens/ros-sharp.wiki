@@ -4,7 +4,7 @@
 
 In addition to Unity, ROS# can be used solely with any compatible .NET project by integrating the libraries (RosBridgeClient, MessageGeneration, Urdf) (please see [platform support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support) and [external dependencies](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#external-dependencies)). ROS# can be installed with three options for .NET integration. 
 
-> You don't need to install ROS# for both Unity and Visual Studio. This page is for Visual Studio installation/configuration. Please head to [Installing and Configuring ROS# for Unity](User_Inst_InstallationROS_sharp.md) if you want to work with Unity Engine. 
+> You don't need to install ROS# for both Unity and Visual Studio. This page is for Visual Studio installation/configuration. Please head to [Installing and Configuring ROS# for Unity](User_Inst_InstallationROS_sharp) if you want to work with Unity Engine. 
 
 
 1. #### NuGet Gallery Installation (Recommended) ####
@@ -33,10 +33,10 @@ In addition to Unity, ROS# can be used solely with any compatible .NET project b
 
 **Next tutorials**
 - **Highly advised: [2. Unity Application Examples with ROS Communication](User_App_ROS_ApplicationExamplesWithROSConnection)**
-- **Or see directly: [4. .NET Implementation Examples](User_App_DotNet_Imp_Example.md)**
+- **Or see directly: [4. .NET Implementation Examples](User_App_DotNet_Imp_Example)**
 
 ###  Further Info 
-* [External Dependencies](Dev_ExternalDependencies.md)
+* [External Dependencies](Dev_ExternalDependencies)
 * [Platform Support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support)
 ----
 © Siemens AG, 2017-2024

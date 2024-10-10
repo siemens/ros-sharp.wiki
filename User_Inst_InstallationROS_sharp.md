@@ -4,7 +4,7 @@
 
 ROS# can be used with Unity by installing the package __or__ with any compatible .NET project by integrating the libraries (RosBridgeClient, MessageGeneration, Urdf) (please see [platform support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support) and [external dependencies](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#external-dependencies)). For both Unity and .NET integration, ROS# can be installed with three options.
 
-> You don't need to install ROS# for both Unity and Visual Studio. This page is for Unity installation/configuration. Please head to [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET.md) if you want to work with Visual Studio. 
+> You don't need to install ROS# for both Unity and Visual Studio. This page is for Unity installation/configuration. Please head to [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET) if you want to work with Visual Studio. 
 
 #### 1. Unity Package Manager (Recommended) ####
 

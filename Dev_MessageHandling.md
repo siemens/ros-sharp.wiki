@@ -10,18 +10,18 @@ In the ROS# Unity package, joint state subscription and publication is handled b
 
 ### Joy Message Handling
 
-Joy messages in ROS are a convenient way to handle robot motion. Similar to the joint state classes in ROS#, ``Joy Subscriber`` and ``Joy Publisher`` are paired with ``Joy Writer`` and ``Joy Reader``, respectively. As the name suggests, Joy Publisher triggers the ``Joy Axis Reader``, which reads directly from Unity's Input Manager. But you are not limited to this: Joy Axis Reader implements the highly flexible ``IAxisReader`` interface, so you can write your own Joy Readers. See for example the third part of the [Gazebo Simulation Scene](User_App_ROS_GazeboSimulationExample.md), where a custom touchscreen joystick is used to publish joy data to ROS and Gazebo.  
+Joy messages in ROS are a convenient way to handle robot motion. Similar to the joint state classes in ROS#, ``Joy Subscriber`` and ``Joy Publisher`` are paired with ``Joy Writer`` and ``Joy Reader``, respectively. As the name suggests, Joy Publisher triggers the ``Joy Axis Reader``, which reads directly from Unity's Input Manager. But you are not limited to this: Joy Axis Reader implements the highly flexible ``IAxisReader`` interface, so you can write your own Joy Readers. See for example the third part of the [Gazebo Simulation Scene](User_App_ROS_GazeboSimulationExample), where a custom touchscreen joystick is used to publish joy data to ROS and Gazebo.  
 
 On the other hand, ``Joy Axis Writers`` directly or indirectly modify a specific joint based on the Joy Data input. This joy data can be captured from the ROS side using the ``Joy Subscriber``, or it can be captured directly within Unity's Input Manager using the ``Joy Axis Input Passer``. These two classes, Joy Subscriber and Joy Axis Input Passer, capture the Joy data and trigger _any_ type of Joy Axis Writer attached to them. There are two built-in joy writers in ROS#.
 
 
 #### Joy to Animate 
 
-Without simulation, if the goal is to directly modify a joint using Joy data, ``Joy Axis Transform Writer`` is the Joy Axis Writer implementation to choose. Based on the input, it doesn't simulate the joint, but directly triggers the joint state writer within the joint limits, then the joint state writer triggers the urdfJoint change. See the [Animate Robot Model In Unity](User_App_NoROS_AnimateRobotModelInUnity3D.md) as an example. 
+Without simulation, if the goal is to directly modify a joint using Joy data, ``Joy Axis Transform Writer`` is the Joy Axis Writer implementation to choose. Based on the input, it doesn't simulate the joint, but directly triggers the joint state writer within the joint limits, then the joint state writer triggers the urdfJoint change. See the [Animate Robot Model In Unity](User_App_NoROS_AnimateRobotModelInUnity3D) as an example. 
 
 #### Joy to Actuate
 
-If the goal is to simulate a joint with proper torque and velocity values, then the ``Joy Axis Joint Motor Writer`` is the Joy Axis Writer to choose. Based on the settings in Unity's built-in hinge joint component (which should be added automatically when importing the urdf), the Joy Axis Joint Motor Writer triggers a state change and sets the target joint velocity for the hinge joint motor component. Then, unlike the Joy Axis Transform Writer, it doesn't trigger the Joint State Writer, but updates the urdfJoint itself. See R2D2's wheel actuation in the [Unity Simulation Scene](User_App_ROS_UnitySimulationExample.md) as an example.
+If the goal is to simulate a joint with proper torque and velocity values, then the ``Joy Axis Joint Motor Writer`` is the Joy Axis Writer to choose. Based on the settings in Unity's built-in hinge joint component (which should be added automatically when importing the urdf), the Joy Axis Joint Motor Writer triggers a state change and sets the target joint velocity for the hinge joint motor component. Then, unlike the Joy Axis Transform Writer, it doesn't trigger the Joint State Writer, but updates the urdfJoint itself. See R2D2's wheel actuation in the [Unity Simulation Scene](User_App_ROS_UnitySimulationExample) as an example.
 
 ### Lazer Scan Message Handling
 

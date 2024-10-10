@@ -215,7 +215,7 @@ public static void CleanUp(RosSocket rosSocket, string publicationId, string sub
 In the ROS# .NET solution you will see the [RosBridgeClientTest](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClientTest) project. For executable implementation examples, see the console examples in this project. 
 
 
-**Next tutorial: [Image Publication](User_App_DotNet_Image_Pub.md)**
+**Next tutorial: [Image Publication](User_App_DotNet_Image_Pub)**
 
 --- 
 

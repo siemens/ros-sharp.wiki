@@ -3,7 +3,7 @@ Note: This tutorial assumes that you have completed tutorial:
 [1 - Installation and Configuration](User_Inst_InstallationAndConfiguration).
 
 ### In Ubuntu VM:
-* Using the following command, launch the `ros_sharp_communication` from `file_server` ROS package file which was previously downloaded in the [ROS on Ubuntu](User_Inst_ROSOnUbuntu) tutorial. This will launch `rosbridge_websocket` and `file_server`, with specific parameters so that ROS is ready to receive any information sent from Unity. For more info, see the [file server package](Dev_FileServer.md).
+* Using the following command, launch the `ros_sharp_communication` from `file_server` ROS package file which was previously downloaded in the [ROS on Ubuntu](User_Inst_ROSOnUbuntu) tutorial. This will launch `rosbridge_websocket` and `file_server`, with specific parameters so that ROS is ready to receive any information sent from Unity. For more info, see the [file server package](Dev_FileServer).
 
 <details>
 <summary class="button primary"><b><u>ROS2 Humble</u></b></summary>

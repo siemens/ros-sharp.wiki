@@ -2,7 +2,7 @@
 
 This tutorial assumes that you have completed:
 * [ROS on Ubuntu](User_Inst_ROSOnUbuntu)
-* [Installing ROS# for Unity](User_Inst_InstallationROS_sharp.md)
+* [Installing ROS# for Unity](User_Inst_InstallationROS_sharp)
 
 ### 1. Setting Up ROS#
 
@@ -10,7 +10,7 @@ This tutorial assumes that you have completed:
    <img src="img\User_Inst_InstallationROS_sharp_addGameObject.png" alt="Add empty GameObject" style="padding-top: 20px; padding-bottom: 20px; width: 60%; height: 60%;">
 2. Add the `Ros Connector` script to the GameObject (`Ctrl+Shift+A`).
    <img src="img\User_Inst_InstallationROS_sharp_addRosConnector.png" alt="Add Ros Connector" style="padding-top: 20px; padding-bottom: 20px; width: 60%; height: 60%;">
-3. Fill in your local address and select your desired serializer and protocol. A specific serializer/protocol might not work for your other packages. If both serializers/protocols are not working for your needs, head to [serializers](Dev_Serializers.md) and [protocols](Dev_Protocols.md) wiki pages for more information. If Unity doesn't complain, leave it as is.
+3. Fill in your local address and select your desired serializer and protocol. A specific serializer/protocol might not work for your other packages. If both serializers/protocols are not working for your needs, head to [serializers](Dev_Serializers) and [protocols](Dev_Protocols) wiki pages for more information. If Unity doesn't complain, leave it as is.
    <img src="img\User_Inst_InstallationROS_sharp_inputIP.png" alt="Input Local-IP" style="padding-top: 20px; padding-bottom: 20px; width: 60.5%; height: 60.5%;">
 4. Run your *(rosbridge server and)* Unity project. If you see a 'connected' notification, you've successfully configured/connected the ROS#.
    <img src="img\User_Inst_InstallationROS_sharp_Connected.png" alt="Success" style="padding-top: 20px; padding-bottom: 20px; width: 60%; height: 60%;">

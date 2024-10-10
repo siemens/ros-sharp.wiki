@@ -1,7 +1,7 @@
 # 3.1 Import a URDF on Windows
 **Note:** This tutorial assumes that you have completed tutorials:
 * [Configuring Unity](User_Inst_Unity3DOnWindows)
-* [R2D2 Setup](User_Inst_R2D2.md)
+* [R2D2 Setup](User_Inst_R2D2)
 
 ## Copy the Model Data into the Unity Asset Folder
 

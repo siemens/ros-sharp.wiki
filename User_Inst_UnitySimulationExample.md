@@ -33,7 +33,7 @@ source install/local_setup.bash
 <summary class="button primary"><u><b>ROS1 Noetic - TurtleBot2</b></u></summary>
 <br>
 
-Note: This tutorial assumes that you have complated [TurtleBot Setup](User_Inst_TurtleBot.md) for ROS Noetic.
+Note: This tutorial assumes that you have complated [TurtleBot Setup](User_Inst_TurtleBot) for ROS Noetic.
 
 
 * In the Ubuntu VM, install `python-xlib` (which is required by `mouse_to_joy.py`) via

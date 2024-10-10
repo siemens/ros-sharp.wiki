@@ -41,7 +41,7 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 # ROS2 Humble
 ros2 launch unity_simulation_scene2 unity_simulation_scene.launch.py
 ```
-This will launch `rosbridge_websocket`, `file_server2` (see [File Server Package](Dev_FileServer.md)), `mouse_to_joy2`.
+This will launch `rosbridge_websocket`, `file_server2` (see [File Server Package](Dev_FileServer)), `mouse_to_joy2`.
 
 As soon as all [ROS](http://www.ros.org/) nodes are launched, the robot in [Unity](https://unity3d.com/) is ready to move.
 * When the `Play` button is pressed and the mouse cursor in Ubuntu is moved the R2D2 will move in [Unity](https://unity3d.com/).
@@ -89,7 +89,7 @@ In [Unity](https://unity3d.com/) the robot will move according to the captured m
 # ROS1 Noetic
 roslaunch unity_simulation_scene unity_simulation_scene.launch
 ```
-This will launch `rosbridge_websocket`, `file_server` (see [File Server Package](Dev_FileServer.md)), `mouse_to_joy` and `rqt_graph`.
+This will launch `rosbridge_websocket`, `file_server` (see [File Server Package](Dev_FileServer)), `mouse_to_joy` and `rqt_graph`.
 
 As soon as all [ROS](http://www.ros.org/) nodes are launched, the robot in [Unity](https://unity3d.com/) is ready to move.
 * When the `Play` button is pressed and the mouse cursor in Ubuntu is moved the TurtleBot will move in [Unity](https://unity3d.com/).

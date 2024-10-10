@@ -10,7 +10,7 @@ Note: This tutorial assumes that you have completed tutorials:
 <br>
 
 
-> $\textcolor{red}{\textsf{Important:}}$ With ROS2, ROS# has moved its tutorials to R2D2 from TurtleBot for convenience. Thus, this section is optional and won't be used in any ROS# tutorial. Also, you don't need to install any robot for those tutorials as R2D2 is already included in the *file_server2* package (see [File Server Package](Dev_FileServer.md)).
+> $\textcolor{red}{\textsf{Important:}}$ With ROS2, ROS# has moved its tutorials to R2D2 from TurtleBot for convenience. Thus, this section is optional and won't be used in any ROS# tutorial. Also, you don't need to install any robot for those tutorials as R2D2 is already included in the *file_server2* package (see [File Server Package](Dev_FileServer)).
 
 This tutorial explains how to set up the example robot [TurtleBot4](https://turtlebot.github.io/turtlebot4-user-manual/setup/basic.html).
 
@@ -44,7 +44,7 @@ export export TURTLEBOT_3D_SENSOR=kinect
 
 <br>
 
-**Next tutorial: [Installing and Configuring ROS# for Unity](User_Inst_InstallationROS_sharp.md) or [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET.md)**
+**Next tutorial: [Installing and Configuring ROS# for Unity](User_Inst_InstallationROS_sharp) or [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET)**
 
 ----
 © Siemens AG, 2017-2024

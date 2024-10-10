@@ -1,7 +1,7 @@
 # 3. Unity Application Examples without ROS Communication
 **Note:** This tutorial assumes that you have completed tutorials:
 * [Configuring Unity](User_Inst_Unity3DOnWindows)
-* [R2D2 Setup](User_Inst_R2D2.md)
+* [R2D2 Setup](User_Inst_R2D2)
 
 The following tutorials describe some applications of ROS# without ROS connection.
 * 3.1 [Import a URDF on Windows](User_App_NoROS_ImportURDFOnWindows)

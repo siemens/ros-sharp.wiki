@@ -116,11 +116,11 @@ namespace RosSharp.RosBridgeClient.MessageTypes.Std
 * In _Build_ > _Configuration Manager_ select:
     * Active Solution Configuration: ROS1 or ROS2
     * Active Solution Platform: Any CPU
-* Click _Build_ > __Batch Build__. For more info see [preprocessor directives](Dev_PreProcDir.md).
+* Click _Build_ > __Batch Build__. For more info see [preprocessor directives](Dev_PreProcDir).
 
 ### 3. Update the RosBridgeClient source in your Unity project
 
-* If you have configured the [post-build events](Dev_PostBuildEvents.md) correctly, this will be done automatically after a successful build.
+* If you have configured the [post-build events](Dev_PostBuildEvents) correctly, this will be done automatically after a successful build.
 * Otherwise copy `Libraries\RosBridgeClient\MessageTypes` to `com.siemens.ros-sharp\Runtime\Libraries\RosBridgeClient\MessageTypes`. Remove all Visual Studio related files as Unity may not like them and throw an error.
 ### 4. Use the new MessageType in your Unity Project
 

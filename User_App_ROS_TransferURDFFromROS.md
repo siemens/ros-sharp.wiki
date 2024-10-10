@@ -4,7 +4,7 @@ Note: This tutorial assumes that you have completed tutorial:
 
 ### In Ubuntu VM
 
-$\textcolor{red}{\textsf{Note:}}$ When a URDF is involved with ROS#, it means that the *file_server(2)* package is being used. Although the basic functionality of the package will be mentioned throughout the tutorials, you can optionally check the [this](Dev_FileServer.md) page for more information about *file_server*.
+$\textcolor{red}{\textsf{Note:}}$ When a URDF is involved with ROS#, it means that the *file_server(2)* package is being used. Although the basic functionality of the package will be mentioned throughout the tutorials, you can optionally check the [this](Dev_FileServer) page for more information about *file_server*.
 
 <details>
 <summary class="button primary"><u><b>ROS2 Humble</b></u></summary>
@@ -39,7 +39,7 @@ Alternatively, for your convenience, you can follow the step two of our [tutoria
 
 <br>
 
-Run the following command to launch the `publish_description_TurtleBot2.launch` file previously downloaded in the [TurtleBot Setup](User_Inst_TurtleBot.md) tutorial. This will start `rosbridge_websocket` and `file_server` and publish the necessary *robot description* and *robot name* parameters to be captured by Unity.
+Run the following command to launch the `publish_description_TurtleBot2.launch` file previously downloaded in the [TurtleBot Setup](User_Inst_TurtleBot) tutorial. This will start `rosbridge_websocket` and `file_server` and publish the necessary *robot description* and *robot name* parameters to be captured by Unity.
 ```bash
 catkin_make
 source devel/setup.bash

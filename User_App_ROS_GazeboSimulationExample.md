@@ -32,12 +32,12 @@ The following diagram provides an overview of the communication flow between Uni
 
 ## Preparation
 #### 1. Setting up the Workspace
-* See [Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample.md)
+* See [Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample)
 #### 2. Setting up the Unity Scene
 * Use Gazebo Simulation Scene for ROS2 importable sample from Unity Package Manager to start.
 * Open the respective scene for each part and follow part-by-part to our [tutorial video on Youtube](https://www.youtube.com/watch?v=ZC9eY0alGDY).
 
-* Although covered in the videos, please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Transfer URDF From ROS](User_App_ROS_TransferURDFFromROS.md).
+* Although covered in the videos, please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Transfer URDF From ROS](User_App_ROS_TransferURDFFromROS).
 
 ## Execution
 
@@ -61,7 +61,7 @@ ros2 launch gazebo_simulation_scene2 gazebo_simulation_scene_diff_drive.launch.p
 ros2 launch gazebo_simulation_scene2 gazebo_simulation_scene_complete_with_UI.launch.py
 ```
 
-* Using the `IAxisReader` C# interface, a custom axis reader is written in this part. This allows users to create and use their own input methods instead of using the default Unity input manager. You should be able to control R2D2 using the on-screen joystick. Further in this part, utilizing the `gz-sim-apply-joint-force-system` Gazebo plugin in the [URDF file](User_Inst_R2D2.md), you can publish a simple Float64 message using the `PubHeadTorque` script and the slider to apply torque directly to the head joint. 
+* Using the `IAxisReader` C# interface, a custom axis reader is written in this part. This allows users to create and use their own input methods instead of using the default Unity input manager. You should be able to control R2D2 using the on-screen joystick. Further in this part, utilizing the `gz-sim-apply-joint-force-system` Gazebo plugin in the [URDF file](User_Inst_R2D2), you can publish a simple Float64 message using the `PubHeadTorque` script and the slider to apply torque directly to the head joint. 
 
 ![playbutton](img/User_App_ROS_GazeboSimulationExample_Execution_ROS2.PNG)
 
