@@ -2,7 +2,7 @@
 
 * **...communicate** with [ROS](http://www.ros.org/) from within your Windows Application.
 
-	Subscribe and publish topics, call and advertise services, set and get parameters and use all features provided by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite). [Here](Info_CodeExample) is a code example.
+	Subscribe and publish topics, call and advertise services, set and get parameters and use all features provided by [rosbridge_suite](http://wiki.ros.org/rosbridge_suite).
 
 * **...import** your robot's URDF model as a Gameobject in [Unity](https://unity3d.com/) ([video](https://youtu.be/EhSbufLlvvc)\*).
 
@@ -45,5 +45,4 @@
 
 ---
 
-© Siemens AG, 2017-2018
-Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
+© Siemens AG, 2017-2024

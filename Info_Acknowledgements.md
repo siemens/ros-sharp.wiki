@@ -1,17 +1,18 @@
 ## ROS# Project Team ##
 
 * [Martin Bischoff](https://github.com/MartinBischoff)
+* [Mehmet Emre Cakal](https://github.com/memrecakal)
+
+### Former Members and Visitors ###
 * [Berkay Alp Cakal](https://github.com/berkayalpcakal)
 * [Daniel Reiter](https://github.com/ReitDan)
 * [Verena Roehrl](https://github.com/roehrlverena)
-
-### Former Members and Visitors ###
-
 * [Suzannah Smith](https://github.com/SuzannahSmith)
 * [Rahul Warrier](https://github.com/jaguar243)
 * [Sifan Ye](https://github.com/sye8)
 
 ## Special Thanks ##
+* [Takeru Nemoto]() for providing feedback for the wiki.
 * [Eric Vollenweider](https://github.com/EricVoll) for providing an updated UWP platform support
 * [Jesper Smith](https://github.com/jespersmith) bug fix regarding min-max angle limits
 * [Odysseas Doumas](https://github.com/odydoum) for a new threading  model, new math functionalities and refactoring
@@ -28,5 +29,5 @@
 
 ---
 
-© Siemens AG, 2017-2020
-Author: Dr. Martin Bischoff (martin.bischoff@siemens.com)
+© Siemens AG, 2017-2024
+

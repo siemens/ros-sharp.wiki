@@ -143,6 +143,9 @@ private void Update()
 
 * For the use of action server implementation in a console application, please see [`FibonacciActionServerConsoleExample.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClientTest/FibonacciActionServerConsoleExample.cs).
 
+<br>
+
+**Next tutorial: [Unity application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)**
+
 ----
-© Siemens AG, 2019
-Author: Berkay Alp Cakal (berkay_alp.cakal.ct@siemens.com)
+© Siemens AG, 2017-2024
