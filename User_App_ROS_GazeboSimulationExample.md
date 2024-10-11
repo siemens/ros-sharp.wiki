@@ -16,7 +16,7 @@ This tutorial aims to demonstrate the simulation of the R2D2 robot in Gazebo, wi
 
 The following diagram provides an overview of the communication flow between Unity and ROS/Gazebo.
 
-![General Picture](img/User_App_ROS_GazeboSimulationExample_Blockdiagram_ROS2.PNG)<br />
+![General Picture](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_GazeboSimulationExample_Blockdiagram_ROS2.png)<br />
 
 
 ### Communication Overview
@@ -35,7 +35,7 @@ The following diagram provides an overview of the communication flow between Uni
 * See [Gazebo Simulation Example Setup](User_Inst_GazeboSimulationExample)
 #### 2. Setting up the Unity Scene
 * Use Gazebo Simulation Scene for ROS2 importable sample from Unity Package Manager to start.
-* Open the respective scene for each part and follow part-by-part to our [tutorial video on Youtube](https://www.youtube.com/watch?v=ZC9eY0alGDY).
+* Open the respective scene for each part and follow part-by-part to our [tutorial video on YouTube](https://www.youtube.com/watch?v=ZC9eY0alGDY).
 
 * Although covered in the videos, please note that meshes and textures of the robot are not included in this Unity project. Instead please import them yourself as described in [Transfer URDF From ROS](User_App_ROS_TransferURDFFromROS).
 
@@ -63,7 +63,7 @@ ros2 launch gazebo_simulation_scene2 gazebo_simulation_scene_complete_with_UI.la
 
 * Using the `IAxisReader` C# interface, a custom axis reader is written in this part. This allows users to create and use their own input methods instead of using the default Unity input manager. You should be able to control R2D2 using the on-screen joystick. Further in this part, utilizing the `gz-sim-apply-joint-force-system` Gazebo plugin in the [URDF file](User_Inst_R2D2), you can publish a simple Float64 message using the `PubHeadTorque` script and the slider to apply torque directly to the head joint. 
 
-![playbutton](img/User_App_ROS_GazeboSimulationExample_Execution_ROS2.PNG)
+![playbutton](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_GazeboSimulationExample_Execution_ROS2.png)
 
 
 </details>
@@ -77,7 +77,7 @@ ros2 launch gazebo_simulation_scene2 gazebo_simulation_scene_complete_with_UI.la
 ## Overview
 This application of [ROS#](https://github.com/siemens/ros-sharp) illustrates the communication between [Unity](https://unity3d.com/) and [ROS](http://www.ros.org/) in which the real time simulation takes place in [Gazebo](http://gazebosim.org/) on the [ROS](http://www.ros.org/) side. The following figure illustrates the general schema of the application.
 
-![General Picture](img/User_App_ROS_GazeboSimulationExample_Blockdiagram.PNG)<br />
+![General Picture](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_GazeboSimulationExample_Blockdiagram.PNG)<br />
 
 
 For simplicity, an existing [Gazebo](http://gazebosim.org/) simulation is used to simulate the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) on the [ROS](http://www.ros.org/) side. The control signals are sent from [Unity](https://unity3d.com/) to [ROS](http://www.ros.org/). Furthermore, the outcomes of [ROS](http://www.ros.org/) are captured by [Unity](https://unity3d.com/) for illustrative purposes.  
@@ -118,12 +118,12 @@ As soon as all ROS nodes are launched, the robot in both simulations is ready to
 ```
 * After clicking the refresh button in the `rqt_graph`, a network similar to the following figure appears:
 
-	![rqt_graph](img/User_App_ROS_GazeboSimulationExample_RQTGraph.PNG)
+	![rqt_graph](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_GazeboSimulationExample_RQTGraph.PNG)
 
 	Here you see that the topic`/sensor_msgs/joy` is published by [Unity](https://unity3d.com/), and the topics `/odom`, `/joint_states` and `/camera/rgb/image_raw/compressed` are subscribed by [Unity](https://unity3d.com/) using `rosbridge_websocket`.
 
 * Pressing the controller buttons or the arrow keys will move the robot in [Gazebo](http://gazebosim.org/) and in [Unity](https://unity3d.com/). Furthermore, the camera image of the [TurtleBot2](http://www.turtlebot.com/turtlebot2/) in [Gazebo](http://gazebosim.org/) is projected onto a plane in [Unity](https://unity3d.com/) for illustrative purposes.
-![playbutton](img/User_App_ROS_GazeboSimulationExample_Execution.PNG)
+![playbutton](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_GazeboSimulationExample_Execution.PNG)
 
 The whole process of preparation and execution can be seen in [the video](https://youtu.be/KUZt7lkc0kM) mentioned above.
 
