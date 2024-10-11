@@ -53,13 +53,13 @@ roslaunch file_server publish_description_turtlebot2.launch
 * The URDF tools in the ROS# Unity package do not use an additional ROS# Connector instance, but use the connector already present in the scene. If there is none, the button next to `ROS Connector Status` will turn red and be pressable. If you click on it, you can create an empty game object with a ROS Connector component. Don't forget to adjust your ROS Connector settings! <br />
 > **Note:** If you are transferring large files, it is advised that you should increase the `Seconds Timeout` in your ROS Connector. Otherwise, it may disconnect without completing all the files.
 * In ROS2, parameters are handled as `<node_name>:<parameter_name>` and, in ROS1, just the parameter name is sufficient. You can select your ROS version from the ROS Connector and `Reset to Default` button will fill the input files according to your ROS version. You can also hover your mouse over them to get a syntax hint. <br/>
-![TransferFromRosWindow](img/User_App_ROS_TransferURDFFromROS_EditorWindow.PNG)
+![TransferFromRosWindow](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_TransferURDFFromROS_EditorWindow.PNG)
  <br />
 
 * Initiate the transfer by clicking on the `Read Robot Description` button. Once all the files have been transferred, the following dialogue box will appear.<br />
-![URDF Assets imported](img/User_App_ROS_TransferURDFFromROS_DialogBox.PNG)<br />
+![URDF Assets imported](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_TransferURDFFromROS_DialogBox.PNG)<br />
 * Click `Yes`. This leads to a creation of a GameObject in the scene<br />
-![Robot in Unity](img\User_App_NoROS_ImportURDFOnWindows_R2D2.png)<br />
+![Robot in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_NoROS_ImportURDFOnWindows_R2D2.png)<br />
 
 
 ##### Next tutorial: [Transfer a URDF from Unity to ROS](User_App_ROS_TransferURDFToROS)
