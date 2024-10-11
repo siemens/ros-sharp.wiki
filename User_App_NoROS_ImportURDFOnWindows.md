@@ -31,7 +31,7 @@
 
 Here is an illustration of the resulting R2D2 GameObject which is directly imported into the scene.
 
-![Imported R2D2 in Unity](img/User_App_NoROS_ImportURDFOnWindows_R2D2.PNG)
+![Imported R2D2 in Unity](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_NoROS_ImportURDFOnWindows_R2D2.png)
 
 ##### Next tutorial: [3.2 Create, Modify and Export a URDF model](User_App_NoROS_ExportURDFOnWindows)
 
