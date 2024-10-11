@@ -51,7 +51,6 @@
 * [Adding New Message Types](Dev_NewMessageTypes)
 * [RosBridgeClient Protocols](Dev_Protocols)
 * [RosBridgeClient Serializers](Dev_Serializers)
-* [Unity Message Handling Code Map](https://github.com/siemens/ros-sharp/wiki/Dev_MessageHandlingCodeMap.pdf)
 * [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model)
 
 ## General Information
