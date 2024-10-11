@@ -9,7 +9,7 @@ In addition to Unity, ROS# can be used solely with any compatible .NET project b
 
 1. #### NuGet Gallery Installation (Recommended) ####
 
-    1. Head to the [NuGet](https://www.nuget.org/profiles/MartinBischoff) page.
+    1. Head to the [NuGet](https://www.nuget.org/profiles/ros-sharp) page.
     2. Install the required packages individually from NuGet.
 
 2. #### Cloning the Repository ####
