@@ -31,7 +31,7 @@ Select the appropriate submenu under the `RosBridgeClient > Auto Generate Messag
 
 In the editor window, find your target by `Browse File...` and once the message file is selected, the package name will be extracted assuming the ROS folder structure, but you can set the package name manually as well.
 
-![](img/Dev_MsgGen_Unity_Single.PNG)
+![](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Dev_MsgGen_Unity_Single.png)
 
 The default output folder is `Assests/RosSharpMessages`, but you can change it by `Select Folder...`
 
@@ -41,13 +41,13 @@ When you are ready, just hit `Generate` and C# script for the message will be re
 
 A similar procedure is applied here. The only difference is that this time, you will be selecting the folder of your ROS package, and the message files will be found.
 
-![](img/Dev_MsgGen_Unity_Package.PNG)
+![](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Dev_MsgGen_Unity_Package.png)
 
 When you are ready, hit `Generate`
 
 ### 3. Directory message
 
-![](img/Dev_MsgGen_Unity_Directory.PNG)
+![](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/Dev_MsgGen_Unity_Directory.PNG)
 
 The tool will take over package naming since there are probably more than one package under the directory.
 
