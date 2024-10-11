@@ -36,7 +36,7 @@ roslaunch file_server ros_sharp_communication.launch
 * The URDF tools in the ROS# Unity package do not use an additional ROS# Connector instance, but use the connector already present in the scene. If there is none, the button next to `ROS Connector Status` will turn red and be pressable. If you click on it, you can create an empty game object with a ROS Connector component. Don't forget to adjust your ROS Connector settings! <br />
 > **Important Note:** It is advised that you should increase the `Seconds Timeout` in your ROS Connector. Otherwise, it may disconnect without completing all the files. 
 * In ROS2, parameters are handled as `<node_name>:<parameter_name>` and, in ROS1, just the parameter name is sufficient. You can select your ROS version from the ROS Connector and `Reset to Default` button will fill the input files according to your ROS version. You can also hover your mouse over them to get a syntax hint. <br/>
-![TransferToRosWindow](img/User_App_ROS_TransferURDFToROS_EditorWindow.PNG)<br />
+![TransferToRosWindow](https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_TransferURDFToROS_EditorWindow.PNG)<br />
 * Select a URDF file to export. In order to transfer meshes and texture files properly, the URDF file must be in the same root folder as the assets.
 * Create a package and enter its name. The URDF file and any resources it needs will be transferred to this package. For example:
 ```bash
@@ -52,7 +52,7 @@ source install/local_setup.bash
 
 ### In Ubuntu VM
 
-<img src="img/User_App_ROS_TransferURDFToROS_RVIZ.png" alt="ROS# Package Install from Git" style="padding-top: 10px; padding-bottom: 5px; width: 95%; height: 95%;">
+<img src="https://raw.githubusercontent.com/wiki/siemens/ros-sharp/img/User_App_ROS_TransferURDFToROS_RVIZ.PNG" alt="ROS# Package Install from Git" style="padding-top: 10px; padding-bottom: 5px; width: 95%; height: 95%;">
 
 Using the `visualize_robot` launch file from the `File Server` package, you can view your robot in rviz, with robot/joint states synchronised with ROS.   
 
