@@ -77,4 +77,4 @@ In the ROS# .NET solution you will see the [RosBridgeClientTest](https://github.
 
 --- 
 
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

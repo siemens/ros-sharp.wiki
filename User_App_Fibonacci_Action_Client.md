@@ -1,16 +1,25 @@
 # Fibonacci Action Client
 
-0. Requirements
+Note: This tutorial assumes that you have completed:
+
+- [Installation and Configuration](User_Inst_InstallationAndConfiguration)
+- Writing a Simple Action Server ([Humble](https://docs.ros.org/en/humble/Tutorials/Intermediate/Writing-an-Action-Server-Client/Py.html)) ([Noetic](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29))
+- [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
+
+### Table of Contents
 1. Launch the Action Server on ROS
-2. Configure Action Client on Unity3D
+2. Configure Action Client on Unity
 3. The Code Explained
 
-## 0. Requirements
-This tutorial assumes that you have completed:
 
-- [1. Installation and Configuration of ROS#](User_Inst_InstallationAndConfiguration)
-- [Writing a Simple Action Server using the Execute Callback](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionServer%28ExecuteCallbackMethod%29)
-- [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
+<details>
+<summary class="button primary"><u><b>ROS2 Humble</b></u></summary>
+
+</details>
+
+<details>
+<summary class="button primary"><u><b>ROS1 Noetic</b></u></summary>
+
 
 ## 1. Launch the Action Server on ROS
 * *Note: This section assumes that you have ROS installed on a machine accessible from Unity machine and have `rosbridge_server` installed in ROS. See [our wiki page](https://github.com/siemens/ros-sharp/wiki/User_Inst_ROSOnUbuntu) for installation guide*
@@ -28,7 +37,7 @@ $ rosrun actionlib_tutorials fibonacci_server
 
 ![User_App_Actionlib_RosServer](img/User_App_Actionlib_RosServer.PNG)
 
-## 2. Configure Action Client on Unity3D
+## 2. Configure Action Client on Unity
 * Create a new empty `GameObject`, name it as 'RosConnector'. This is where we will attach our `RosConnector` and `UnityFibonacciActionClient` components.
 
 * `Action Name` is the name of the action, set it to "fibonacci". Usually published and subscribed topics are named as 'action_name/goal', 'action_name/feedback', etc.
@@ -116,9 +125,12 @@ public void RegisterGoal()
 
 * For the use of action client implementation in a console application, please see [`FibonacciActionClientConsoleExample.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClientTest/FibonacciActionClientConsoleExample.cs).
 
+
+</details>
 <br>
 
 **Next tutorial: [Fibonacci Action Server](User_App_Fibonacci_Action_Server)**
 
+
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

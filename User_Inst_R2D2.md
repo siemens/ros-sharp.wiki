@@ -33,5 +33,5 @@ For the ROS#/ROS2 tutorials, we will use a slightly modified R2D2 example robot 
 ##### Next tutorial: [Gazebo Setup on VM](User_Inst_Gazebo)
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025
 

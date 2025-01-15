@@ -63,4 +63,4 @@ Hyper-V offers native integration with Windows and efficient resource management
 
 ##### Next tutorial: [ROS on Ubuntu](User_Inst_ROSOnUbuntu)
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

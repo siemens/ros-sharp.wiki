@@ -108,7 +108,7 @@ roslaunch file_server visualize_robot.launch model:=$(rospack find <package name
 ##### Next tutorial: [Unity Simulation Scene Example](User_App_ROS_GazeboSimulationExample)
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025
 <!-- 
 <style>
 /* Button styles */

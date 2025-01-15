@@ -39,4 +39,4 @@ __Example: Apply Torque to Continuous or Revolute Joints__
 * Apply `negative torque` around forward-axis to observe the same counter-clockwise rotation.   
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

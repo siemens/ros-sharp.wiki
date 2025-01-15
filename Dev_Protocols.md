@@ -59,4 +59,4 @@ If you tested a protocol on a new platform,
 and can contribute with new info in above table, please do!
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

@@ -46,4 +46,4 @@ ROS# can be used with Unity by installing the package __or__ with any compatible
 ###  Further Info ###
 * [External Dependencies](https://github.com/siemens/ros-sharp/wiki/Dev_ExternalDependencies)
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

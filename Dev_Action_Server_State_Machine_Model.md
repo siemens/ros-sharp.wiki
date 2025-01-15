@@ -130,4 +130,4 @@ To start advertising and subscribing, please call `Start()`. Note that `Start()`
 `Stop()` will unadvertise and unsubscribe all topics and close the socket it is using.
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

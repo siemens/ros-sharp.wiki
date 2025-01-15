@@ -89,4 +89,4 @@ public static void ToggleROSVersion(RosVersion selectedROSVersion)
 **Why not build both in the first place and dynamically link like in .NET?** Well, because Unity does not provide the latest stable versions of our dependencies, and we have to follow what they provide. This means that our DLLs would ask for different versions (e.g. System.Text.Json.dll) and throw errors unless we downgrade our dependencies. Yes, in theory it is possible to modify the Unity installation and use our preferred DLLs. In practice, however, this approach is neither very user-friendly nor very secure. So Unity compiles our scripts the way it wants, using its own built-in DLLs, and we do not deliberately try to downgrade ROS# just to follow Unity's old packages. 
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

@@ -39,4 +39,4 @@ chmod +x joy_to_twist.py
 **Next tutorial: [Unity application examples with ROS communication](User_App_ROS_ApplicationExamplesWithROSConnection) or [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET)**
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

@@ -1,19 +1,26 @@
 # Fibonacci Action Server
 
-0. Requirements
-1. Configure Action Server on Unity3D
+Note: This tutorial assumes that you have completed:
+
+- [Installation and Configuration](User_Inst_InstallationAndConfiguration)
+- Writing a Simple Action Client ([Humble](https://docs.ros.org/en/humble/Tutorials/Intermediate/Writing-an-Action-Server-Client/Py.html)) ([Noetic](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient))
+- [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
+
+### Table of Contents
+1. Configure Action Server on Unity
 2. Run the Action Client on ROS
 3. About the Server State Machine Model
 4. The Code Explained
 
-## 0. Requirements
-This tutorial assumes that you have completed:
+<details>
+<summary class="button primary"><u><b>ROS2 Humble</b></u></summary>
 
-- [1. Installation and Configuration](User_Inst_InstallationAndConfiguration)
-- [Writing a Simple Action Client](http://wiki.ros.org/actionlib_tutorials/Tutorials/SimpleActionClient)
-- [How to add new Message Types](https://github.com/siemens/ros-sharp/wiki/Dev_NewMessageTypes)
+</details>
 
-## 1. Configure Action Server on Unity3D
+<details>
+<summary class="button primary"><u><b>ROS1 Noetic</b></u></summary>
+
+## 1. Configure Action Server on Unity
 * Create a new empty `GameObject`, name it as 'RosConnector'. This is where we will attach our `RosConnector` and `UnityFibonacciActionServer` components.
 
 * `Action Name` is the name of the action, set it to "fibonacci". Usually published and subscribed topics are named as 'action_name/goal', 'action_name/feedback', etc.
@@ -143,9 +150,11 @@ private void Update()
 
 * For the use of action server implementation in a console application, please see [`FibonacciActionServerConsoleExample.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClientTest/FibonacciActionServerConsoleExample.cs).
 
+
+</details>
 <br>
 
 **Next tutorial: [Unity application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)**
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

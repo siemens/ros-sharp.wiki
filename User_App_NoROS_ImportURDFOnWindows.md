@@ -36,4 +36,4 @@ Here is an illustration of the resulting R2D2 GameObject which is directly impor
 ##### Next tutorial: [3.2 Create, Modify and Export a URDF model](User_App_NoROS_ExportURDFOnWindows)
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

@@ -39,4 +39,4 @@ In addition to Unity, ROS# can be used solely with any compatible .NET project b
 * [External Dependencies](Dev_ExternalDependencies)
 * [Platform Support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support)
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025

@@ -53,7 +53,7 @@ chmod +x mouse_to_joy.py
 **Next tutorial: [Gazebo Simulation Scene Setup](User_Inst_GazeboSimulationExample)**
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025
 
 <!-- <style>
 /* Button styles */

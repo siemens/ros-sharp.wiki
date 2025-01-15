@@ -30,4 +30,4 @@ A URDF model created in ROS# can be used like any other robot. Watch this [video
 ##### Next tutorial: [3.3 Animate a Robot Model in Unity](User_App_NoROS_AnimateRobotModelInUnity3D)
 
 ----
-© Siemens AG, 2017-2024
+© Siemens AG, 2017-2025
