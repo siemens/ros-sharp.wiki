@@ -9,11 +9,76 @@ Note: This tutorial assumes that you have completed:
 ### Table of Contents
 1. Configure Action Server on Unity
 2. Run the Action Client on ROS
-3. About the Server State Machine Model
-4. The Code Explained
+3. The Code Explained
 
 <details>
 <summary class="button primary"><u><b>ROS2 Humble</b></u></summary>
+
+## 1. Configure Action Server on Unity
+
+* Create a new empty `GameObject`, name it as 'RosConnector'. This is where we will attach our `RosConnector` and `UnityFibonacciActionServer` components. 
+    - Or you can head to the `Unity Package Manager` window and under the `Samples` section of ROS# you can import the `Fibonacci Action Scene`. For the sake of this tutorial, disable the client component under `RosConnector`.
+
+* `Action Name` is the name of the action, set it to "/fibonacci".
+
+* `Status` and `Feedback` are the fields to inform users about the current state of action server, and updated by `FibonacciActionServer` object in accordance with the server state machine model.
+
+* Simply run the Unity application, and then run the action client on the ROS side.
+
+<div style="display: flex; justify-content: left">
+  <img src="img/User_App_ROS_UnityActionServer_Inspector_ROS2.PNG" style="width: 75%;" />
+</div>
+
+
+## 2. Run the Action Client on ROS
+
+- Run RosBridge Websocket and the Fibonacci Action Client example from the ROS2 tutorials package action_tutorials_page. The package can be installed using the package manager `sudo apt install ros-humble-action-tutorials-cpp` or from the ROS2 tutorial page: [Writing an Action Server and Client (C++)](https://docs.ros.org/en/humble/Tutorials/Intermediate/Writing-an-Action-Server-Client/Cpp.html).   
+
+- Note that to be able to cancel actions, the `send_action_goals_in_new_thread` parameter of the websocket should be set.  
+
+- Although there is also a Python version of the tutorial package from the ROS2 documentation, we recommend using the C++ package because there are some bugs with the Python package that make it unable to cancel actions and crash rqt.   
+
+```bash
+ros2 run rosbridge_server rosbridge_websocket --ros-args -p send_action_goals_in_new_thread:=true
+
+# Another terminal
+ros2 run action_tutorials_cpp fibonacci_action_client
+```
+
+![User_App_Actionlib_RosServer_ROS2](img/User_App_Actionlib_RosServer_ROS2.PNG)
+![User_App_Actionlib_FibonacciClient_ROS2](img/User_App_Actionlib_FibonacciClient_ROS2.PNG)
+
+- Alternatively, you can enable both the client and the server in the Unity scene without using the `action_tutorials_cpp`. But the `rosbridge_server` must be running in any case. 
+
+<div style="display: flex; justify-content: left">
+  <img src="img/User_App_ROS_UnityActionServer_Inspector_Together_ROS2.PNG" style="width: 75%;" />
+</div>
+
+## 3. The Code Explained
+
+The [`FibonacciActionServer.cs`](Libraries/RosBridgeClient/Actionlib/FibonacciActionServer.cs) is a derived client implementation of the generic abstract class [`ActionServer.cs`](Libraries/RosBridgeClient/Actionlib/ActionServer.cs). In ROS#, each action server and client must implement their respective abstract classes. For more information about the Fibonacci Action server implementation, see [.NET Fibonacci Action Client/Server](User_App_DotNet_Fibonacci_Action). For more information about the under-the-hood abstract classes and state machine model, see [Actions Middleware Implementation](Dev_Actions), and [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model), respectively. In this subsection, only the Unity usage example of the Fibonacci Action Server is discussed.
+
+```csharp
+private void Start()
+{
+    rosConnector = GetComponent<RosConnector>();
+    fibonacciActionServer = new FibonacciActionServer(actionName, rosConnector.RosSocket, new Log(x => Debug.Log(x)));
+    fibonacciActionServer.Initialize();
+}
+```
+
+To create a client instance, a `RosSocket` instance, the action name, and a _logger_ function must be passed to the constructor. The action name is not the same as the action message type, it is just a custom name. Message types are handled under the hood. `Console.Log` is used as the logger function in this example. 
+
+
+```csharp
+private void Update()
+{
+    status = fibonacciActionServer.GetStatus().ToString();
+    feedback = fibonacciActionServer.GetFeedbackSequenceString();
+}
+```
+
+Although not necessary, status, feedback can be stored in the update loop for monitoring. These values are already handled and sent within the server implementation by their corresponding callback functions. For more information, see [Actions Middleware Implementation](Dev_Actions).
 
 </details>
 
@@ -53,14 +118,14 @@ $ rosrun actionlib_tutorials fibonacci_client
 ![User_App_Actionlib_RosClientSuccess](img/User_App_Actionlib_RosClientSuccess.PNG)
 
 
-## 3. About the Server State Machine Model
+## 3. The Code Explained
 * In [Actionlib Detailed Description](http://wiki.ros.org/actionlib/DetailedDescription), ROS defines the action server with the following state machine model:
 
 ![Original at: http://wiki.ros.org/actionlib/DetailedDescription?action=AttachFile&do=get&target=server_states_detailed.png](img/Dev_Action_State_Machine.png)
 
 *Image from [ROS Actionlib Detailed Description](http://wiki.ros.org/actionlib/DetailedDescription)*
 
-* [`ActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/ActionServer.cs) implements the state machine model above. (See [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model) for details). For this example, we will only implement the following simplified state machine:
+* [`ActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/ActionServer.cs) implements the state machine model above. (See [Action Server State Machine Model](Dev_Action_Server_State_Machine_Model) and [Action Middleware Implementation](Dev_Actions) for details). For this example, we will only implement the following simplified state machine:
 
 ![User_App_UnityServer_StateMachine](img/User_App_UnityServer_StateMachine.PNG)
 
@@ -75,7 +140,6 @@ $ rosrun actionlib_tutorials fibonacci_client
 | **setCanceled**    | `protected void SetCanceled()`         | `protected virtual void OnGoalCanceled()`               |
 
 
-## 4. The Code Explained
 * [`ActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/ActionServer.cs) is an abstract class which can be implemented by providing the message types of the defined ROS action. Please see the example implementation [`FibonacciActionServer.cs`](https://github.com/siemens/ros-sharp/blob/master/Libraries/RosBridgeClient/Actionlib/FibonacciActionServer.cs) to observe the message types used for Fibonacci action example.
 
 ```csharp
