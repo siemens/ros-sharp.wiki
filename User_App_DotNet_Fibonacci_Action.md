@@ -267,10 +267,6 @@ Here is the documentation for the overridden methods and custom methods in the *
 
 ---
 
-Thank you for providing the correct script! Based on the updated **ROS2** Fibonacci action server code, here's the documentation for the ROS2-specific methods and functionality with code snippets where applicable:
-
----
-
 ### 4.4.1.2 Overridden Methods
 
 These methods are overridden to implement server-specific behavior for the **FibonacciActionServer** in **ROS2**.
