@@ -1,6 +1,6 @@
 # 1.1  Configuring Unity
 
-- Please see [platform support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support) and [external dependencies](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#external-dependencies) before. 
+- Please see [platform support](https://github.com/siemens/ros-sharp/tree/master?tab=readme-ov-file#platform-support) and [external dependencies](https://github.com/siemens/ros-sharp/wiki/Dev_ExternalDependencies) before. 
 
 - __Starting with version 2.1.1 of ROS#__, the .NET solution supports multi-framework targeting, including `.NET Standard 2.1` and `.NET (Core) 8.0`. Thus, it should work with the `.NET Standard 2.1` and `.NET Framework` *API Compatibility Level* in Unity settings, including the `IL2CPP` *scripting backend*. However, `IL2CPP` *scripting backend* support has only been tested to a limited extent on Windows. Full support for other platforms is not guaranteed.
 
