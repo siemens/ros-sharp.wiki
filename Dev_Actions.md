@@ -6,10 +6,10 @@ This page will guide you through the under the hood implementation of actions in
 
 ## Table of Contents
 
-4.4.1 [Roadmap - General Picture](#441-roadmap---general-picture)
-4.4.2 [Communication: ROS Bridge Interface](#442-communication-ros-bridge-interface)
-4.4.3 [Communicators: Consumers and Providers](#443-communicators-consumers-and-providers)
-4.4.4 [RosSocket: Accessing Communicatiors](#444-rossocket-accessing-communicators)
+4.4.1 [Roadmap - General Picture](#441-roadmap---general-picture)\
+4.4.2 [Communication: ROS Bridge Interface](#442-communication-ros-bridge-interface)\
+4.4.3 [Communicators: Consumers and Providers](#443-communicators-consumers-and-providers)\
+4.4.4 [RosSocket: Accessing Communicatiors](#444-rossocket-accessing-communicators)\
 4.4.5 [Abstract Classes ](#445-abstract-classes)
 
 
