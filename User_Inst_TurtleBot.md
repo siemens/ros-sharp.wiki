@@ -47,7 +47,7 @@ export export TURTLEBOT_3D_SENSOR=kinect
 **Next tutorial: [Installing and Configuring ROS# for Unity](User_Inst_InstallationROS_sharp) or [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET)**
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026
 <!-- 
 <style>
 /* Button styles */

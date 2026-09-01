@@ -44,4 +44,4 @@ RosSocket rosSocket = new RosSocket(IProtocol protocol, ISerializer serializer);
 * For platform compatibilities, please see the [issues](https://github.com/siemens/ros-sharp/issues?q=is%3Aissue+newtonsoft).
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

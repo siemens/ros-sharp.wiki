@@ -19,4 +19,4 @@
 ##### Next tutorial: [1.2 Installing Ubuntu on Virtual Machine](User_Inst_UbuntuOnOracleVM)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

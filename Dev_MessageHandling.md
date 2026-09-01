@@ -42,4 +42,4 @@ The reader creates an array of rays based on parameters such as the number of sa
 The entire process, from generating the scan data in Unity to sending it as a message in ROS, occurs automatically at regular intervals defined by the `FixedUpdate()` method. This ensures that the laser scan data is continuously updated in both Unity and ROS.
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

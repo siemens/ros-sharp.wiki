@@ -221,4 +221,4 @@ private void Update()
 **Next tutorial: [Unity application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)**
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

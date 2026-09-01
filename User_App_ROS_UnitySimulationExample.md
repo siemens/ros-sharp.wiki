@@ -106,4 +106,4 @@ This and the whole process of preparation and execution is demonstrated in the [
 ##### Next tutorial: [Application examples without ROS communication](User_App_NoROS_ApplicationExamplesWithoutROSConnection)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

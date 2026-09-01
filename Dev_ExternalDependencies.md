@@ -36,4 +36,4 @@
 > There is no need to install them manually because they are already included in the package (`com.siemens.ros-sharp/Plugins`). Some of these dependencies have different versions than the .NET solution dependencies. Some of the newer versions conflict with Unity's built-in DLLs. If you really need to know, you can use a DLL analyzer tool to determine their specific versions.
 ---
 
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

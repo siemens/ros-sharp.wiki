@@ -20,4 +20,4 @@ The following tutorials describe how to install and setup the environment.
 - 1.5  [Installing and Configuring ROS# for .NET](User_Inst_InstallationROS_sharp_DotNET)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

@@ -23,4 +23,4 @@ In your Unity Scene containing the URDF model, now do the following:
 * As an alternative to [JoyAxisJointTransformWriter](https://github.com/siemens/ros-sharp/blob/master/com.siemens.ros-sharp/Runtime/RosBridgeClient/MessageHandling/JoyAxisJointTransformWriter.cs) you can use [JoyAxisJointMotorWriter](https://github.com/siemens/ros-sharp/blob/master/com.siemens.ros-sharp/Runtime/RosBridgeClient/MessageHandling/JoyAxisJointMotorWriter.cs) to control the joint motor speed instead of  moving the transform.
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

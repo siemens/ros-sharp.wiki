@@ -954,4 +954,4 @@ In this final part of the code, we reset the `isWaitingForGoal` event, signaling
 </details>
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

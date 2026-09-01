@@ -135,4 +135,4 @@ The whole process of preparation and execution can be seen in [the video](https:
 ##### Next tutorial: [2.4 Unity Simulation Example](User_App_ROS_UnitySimulationExample)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

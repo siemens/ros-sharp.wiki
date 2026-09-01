@@ -47,6 +47,6 @@ You can find your local IP address using,
 ##### Next tutorial: [Gazebo Setup on VM](User_Inst_Gazebo)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026
 
 

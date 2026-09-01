@@ -36,4 +36,4 @@ In case you want to publish your contribution under a different License than the
 
 ---
 
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

@@ -159,4 +159,4 @@ ros2 topic echo /test
 **Next tutorial: [Transfer a URDF from ROS to Unity](User_App_ROS_TransferURDFFromROS)**
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

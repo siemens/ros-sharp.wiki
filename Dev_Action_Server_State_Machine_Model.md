@@ -294,4 +294,4 @@ To start advertising and subscribing, please call `Start()`. Note that `Start()`
 </details>
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026

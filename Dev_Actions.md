@@ -455,6 +455,6 @@ These methods handle core functionality and should not typically be overridden b
 | `UpdateAndPublishStatus` | `ActionStatus actionStatus` | Updates the server's internal state and publishes it (only ROS1) .                |
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026
 
 

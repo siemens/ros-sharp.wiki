@@ -93,5 +93,5 @@ gazebo --version
 **Next tutorial: [TurtleBot Setup](User_Inst_TurtleBot) (Optional for ROS2 users)**
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026
 

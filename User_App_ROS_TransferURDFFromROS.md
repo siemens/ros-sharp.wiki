@@ -65,7 +65,7 @@ roslaunch file_server publish_description_turtlebot2.launch
 ##### Next tutorial: [Transfer a URDF from Unity to ROS](User_App_ROS_TransferURDFToROS)
 
 ----
-© Siemens AG, 2017-2025
+© Siemens AG, 2017-2026
 
 <!-- <style>
 /* Button styles */
