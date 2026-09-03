@@ -253,16 +253,19 @@ Used in:
 
 ##### **visualize_robot.launch.py**
 
-Sets up the environment for basic visualization of a robot model using RVIZ. By default, this launcher file is configured to work out of the box with the [Transferring a URDF from Unity to ROS] tutorial (User_App_ROS_TransferURDFToROS). Instead of reading the /robot_description topic for the model, it loads the exported .urdf file directly from your package's share directory, thus the called joint_state_publisher node has no physical meaning but just for demonstration.
+Sets up the environment for basic visualization of a robot model using RVIZ. By default, this launcher file is configured to work out of the box with the [transferring a URDF from Unity to ROS](User_App_ROS_TransferURDFToROS) tutorial: `r2d2.urdf` from the package `urdf_export_test`
 
 ```python
-# Read the RViz config file, replace the placeholder with the actual path, and write to a temporary file
-    with open(rviz_config_file_path, 'r') as infp:
-        rviz_config_content = infp.read().replace('Description File:', 'Description File: ' + urdf_file_path)
+    # Read the URDF file content
+    with open(urdf_file_path, 'r') as infp:
+        robot_description = infp.read()
 
-    tmp_rviz_config_file = NamedTemporaryFile(delete=False, suffix='.rviz')
-    with open(tmp_rviz_config_file.name, 'w') as outfp:
-        outfp.write(rviz_config_content)
+    # Path to the RViz configuration file
+    rviz_config_file_path = os.path.join(
+        get_package_share_directory("file_server2"),
+        'rviz',
+        rviz_config_file
+    )
 
     # Define nodes
     joint_state_publisher_node = Node(

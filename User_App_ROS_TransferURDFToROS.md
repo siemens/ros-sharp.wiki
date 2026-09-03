@@ -69,6 +69,8 @@ Using the `visualize_robot` launch file from the `File Server` package, you can 
 colcon build
 source install/local_setup.bash
 ros2 launch file_server2 visualize_robot.launch.py
+
+# By default, opens r2d2.urdf from the package urdf_export_test. 
 ```
 
 This will launch `robot_state_publisher`, `joint_state_publisher`, and RVIZ.
@@ -82,7 +84,7 @@ ros2 launch file_server2 visualize_robot.launch.py urdf_file:=your_robot_name.ur
 # Change package name:
 ros2 launch file_server2 visualize_robot.launch.py package_name:=your_package_name
 
-# Change default RVIZ config file: (Don't forget that it needs to be in the /rviz folder of your package!)
+# Change default RVIZ config file: (config is expected to be in the /rviz folder of your package)
 ros2 launch file_server2 visualize_robot.launch.py rviz_config_file:=your_rviz_config_file.rviz
 ```
 
